@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ポケモン概要</title>
+<style>
+:root{--bg:#fff;--fg:#1d2433;--card:#f4f6fb;--accent:#e3350d;--mut:#5b6475}
+@media(prefers-color-scheme:dark){:root{--bg:#12151c;--fg:#e8ebf2;--card:#1c212c;--mut:#9aa3b5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 system-ui,"Hiragino Sans","Noto Sans JP",sans-serif}
+header{background:var(--accent);color:#fff;padding:40px 16px;text-align:center}
+header h1{margin:0 0 8px;font-size:2rem}
+main{max-width:820px;margin:0 auto;padding:16px}
+h2{border-left:6px solid var(--accent);padding-left:10px;margin-top:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border-radius:10px;padding:14px}
+.card b{display:block;margin-bottom:4px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px;border-bottom:1px solid var(--card);text-align:left}
+th{background:var(--card)}
+.tags span{display:inline-block;background:var(--card);border-radius:99px;padding:2px 10px;margin:2px;font-size:.9rem}
+footer{text-align:center;color:var(--mut);padding:24px 16px;font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+<h1>ポケモン概要</h1>
+<p>「ポケットモンスター」シリーズをひと目で把握</p>
+</header>
+<main>
+
+<h2>ポケモンとは</h2>
+<p>1996年に任天堂から発売された『ポケットモンスター 赤・緑』(ゲームフリーク開発、田尻智 原案)で始まった作品シリーズ。不思議な生き物「ポケモン」を捕まえ、育て、交換・対戦するのが基本です。ゲームのほか、アニメ、カードゲーム、映画、グッズ、アプリへと展開し、世界で最も売れているメディアミックス作品の一つです。</p>
+
+<div class="grid">
+<div class="card"><b>種類数</b>1,000種以上(第9世代時点)</div>
+<div class="card"><b>権利元</b>株式会社ポケモン / 任天堂 / ゲームフリーク / クリーチャーズ</div>
+<div class="card"><b>キャッチコピー</b>「ゲットだぜ!」</div>
+<div class="card"><b>マスコット</b>ピカチュウ(でんきタイプ)</div>
+</div>
+
+<h2>ゲームの基本</h2>
+<ul>
+<li><b>ゲット</b>:モンスターボールで野生のポケモンを捕まえる</li>
+<li><b>育成</b>:バトルで経験値を得てレベルアップ、進化する</li>
+<li><b>バトル</b>:最大6匹でパーティを組み、技を選んで戦う</li>
+<li><b>交換・通信</b>:他のプレイヤーと交換し図鑑を完成させる</li>
+<li><b>目標</b>:ジムリーダーに勝ち、ポケモンリーグの頂点(チャンピオン)を目指す</li>
+</ul>
+
+<h2>タイプ(18種類)</h2>
+<p>技とポケモンには属性があり、相性で与えるダメージが変わります(例:みずはほのおに強い)。</p>
+<div class="tags">
+<span>ノーマル</span><span>ほのお</span><span>みず</span><span>でんき</span><span>くさ</span><span>こおり</span><span>かくとう</span><span>どく</span><span>じめん</span><span>ひこう</span><span>エスパー</span><span>むし</span><span>いわ</span><span>ゴースト</span><span>ドラゴン</span><span>あく</span><span>はがね</span><span>フェアリー</span>
+</div>
+
+<h2>主なメインシリーズ(世代)</h2>
+<table>
+<tr><th>世代</th><th>代表作</th><th>舞台</th></tr>
+<tr><td>第1</td><td>赤・緑 / 青 / ピカチュウ</td><td>カントー</td></tr>
+<tr><td>第2</td><td>金・銀</td><td>ジョウト</td></tr>
+<tr><td>第3</td><td>ルビー・サファイア</td><td>ホウエン</td></tr>
+<tr><td>第4</td><td>ダイヤモンド・パール</td><td>シンオウ</td></tr>
+<tr><td>第5</td><td>ブラック・ホワイト</td><td>イッシュ</td></tr>
+<tr><td>第6</td><td>X・Y</td><td>カロス</td></tr>
+<tr><td>第7</td><td>サン・ムーン</td><td>アローラ</td></tr>
+<tr><td>第8</td><td>ソード・シールド</td><td>ガラル</td></tr>
+<tr><td>第9</td><td>スカーレット・バイオレット</td><td>パルデア</td></tr>
+</table>
+
+<h2>ゲーム以外の展開</h2>
+<div class="grid">
+<div class="card"><b>アニメ</b>1997年開始。サトシとピカチュウの旅が長年の主役</div>
+<div class="card"><b>ポケモンカード</b>1996年開始。世界的なトレーディングカードゲーム</div>
+<div class="card"><b>Pokémon GO</b>2016年配信。現実世界で捕まえる位置情報ゲーム</div>
+<div class="card"><b>映画・グッズ</b>毎年の劇場版、ぬいぐるみ、ポケモンセンター</div>
+</div>
+
+<h2>魅力</h2>
+<ul>
+<li>集める・育てる・戦う・交換する、という幅広い遊び方</li>
+<li>子どもから大人まで楽しめるシンプルなルールと奥深い対戦</li>
+<li>多彩なキャラクターデザインと世代を超えたファン層</li>
+</ul>
+
+</main>
+<footer>ポケモンは任天堂・クリーチャーズ・ゲームフリークの登録商標です。本ページは非公式の概要紹介です。</footer>
+</body>
+</html>
