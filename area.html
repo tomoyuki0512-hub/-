@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>八千代市の有権者・地域データ｜八千代市議選2026 候補者ガイド</title>
+<meta name="claude:search" content="千葉県八千代市の有権者数（選挙人名簿登録者数170,890人、2026年12月1日）と期日前投票の状況、駅ごと（八千代緑が丘・八千代中央・八千代台・勝田台・京成大和田・村上）の推計有権者数、年齢構成、子育て世帯・1人暮らし世帯の割合、年代別未婚率、38投票区の有権者数と2022年市議選の投票率をまとめたページ。">
+<meta name="description" content="八千代市の有権者数（2026年12月1日時点170,890人）と、駅ごとの推計有権者数・年齢・子育て世帯・1人暮らし世帯の割合、年代別の未婚率、投票区ごとの有権者数と前回投票率。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#141414,#f2f2f2);--sub:light-dark(#5b5b5b,#a9a9a9);--line:light-dark(#e3e3e3,#2c2c2c);--card:light-dark(#fff,#1a1a1a);--red:#e8380d;--band:light-dark(#f6f3ee,#1a1816);--track:light-dark(#f1eeea,#242220);--bar:#e8380d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--red);color:#fff}
+header .wrap{padding-block:22px 40px}
+.crumb{margin:0 0 26px;font-weight:700;font-size:15px}
+.crumb a{text-underline-offset:3px}
+.kicker{font-weight:700;font-size:15px;opacity:.92;margin:0 0 6px}
+h1{font-size:clamp(28px,4.2vw,44px);line-height:1.15;margin:0;font-weight:900}
+.hero{display:inline-block;font-size:clamp(56px,10vw,104px);line-height:1;letter-spacing:-.01em;margin-right:.06em}
+.lead{margin:12px 0 0;font-size:15px;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px;max-width:880px}
+.stats div{border-top:2px solid rgba(255,255,255,.5);padding-top:8px}
+.stats b{display:block;font-size:clamp(24px,3.2vw,34px);line-height:1.1;font-weight:900}
+.stats span{font-size:13px;opacity:.92}
+.early{margin:22px 0 0;background:rgba(0,0,0,.16);display:inline-block;padding:10px 14px;border-radius:6px;font-size:15px}
+.early b{font-size:20px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding-block:14px;font-size:15px;font-weight:700;border-bottom:1px solid var(--line)}
+.toc a{text-decoration:none;color:var(--sub)}
+.toc a:hover{color:var(--ink);text-decoration:underline}
+section{padding-block:40px;scroll-margin-top:8px}
+h2{font-size:clamp(23px,3vw,31px);line-height:1.2;margin:0 0 10px;font-weight:900}
+h3{font-size:19px;margin:28px 0 8px;font-weight:900}
+.band{background:var(--band)}
+.note{color:var(--sub);font-size:14px;margin:0 0 18px;max-width:780px}
+.two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:40px;align-items:start}
+/* bar chart */
+.chart{position:relative;max-width:900px;--lc:11em;--gp:12px}
+.row{display:grid;grid-template-columns:minmax(0,var(--lc)) minmax(0,1fr);gap:var(--gp);align-items:center;padding:6px 4px;border-radius:4px;outline:none;cursor:default}
+.row:hover,.row:focus-visible{background:light-dark(rgba(232,56,13,.07),rgba(232,56,13,.14))}
+.row:focus-visible{box-shadow:0 0 0 2px var(--red)}
+.lab b{display:block;font-size:15px;line-height:1.3}
+.lab small{display:block;font-size:12px;color:var(--sub);line-height:1.3}
+.trk{position:relative;display:flex;align-items:center;height:30px}
+.trk i{display:block;height:18px;background:var(--bar);border-radius:0 4px 4px 0;flex:none;width:calc((100% - var(--rs,4.6em)) * var(--p,0))}
+.trk em{font-style:normal;font-weight:900;font-size:15px;margin-left:5px;padding:0 3px;white-space:nowrap;font-variant-numeric:tabular-nums;position:relative;z-index:1;background:var(--cbg)}
+.chart{--cbg:var(--bg)}.band .chart{--cbg:var(--band)}
+.row:hover .trk em,.row:focus-visible .trk em{background:transparent}
+.refline{position:absolute;top:22px;bottom:0;left:calc(var(--lc) + var(--gp) + 4px + (100% - var(--lc) - var(--gp) - 8px - var(--rs,4.6em)) * var(--p,0));border-left:1.5px dashed var(--sub);pointer-events:none}
+.reflab{position:relative;height:22px;margin:0 4px 0 calc(var(--lc) + var(--gp) + 4px);font-size:12px;color:var(--sub)}
+.reflab span{position:absolute;left:calc((100% - var(--rs,4.6em)) * var(--p,0));transform:translateX(-50%);white-space:nowrap;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.chips button{font:inherit;font-size:14px;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips button:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.mdesc{margin:0 0 4px;font-size:15px;max-width:800px}
+.mdesc b{font-weight:900}
+.msrc{margin:0 0 14px;font-size:13px;color:var(--sub);max-width:800px}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin:6px 0 4px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px}
+.tile span{display:block;font-size:13px;color:var(--sub);line-height:1.4}
+.tile b{display:block;font-size:30px;line-height:1.15;font-weight:900;margin-top:4px}
+.tile small{display:block;font-size:12px;color:var(--sub);margin-top:2px}
+.side .tiles{grid-template-columns:minmax(0,1fr)}
+/* tables */
+details{margin-top:22px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+summary{cursor:pointer;padding:12px 16px;font-weight:900;font-size:16px}
+.scroll{overflow-x:auto;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{font-size:12px;color:var(--sub);font-weight:700;white-space:nowrap;background:var(--card);position:sticky;top:0}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody th{font-weight:900;white-space:nowrap}
+.at th:first-child,.at td:first-child{position:sticky;left:0;background:var(--card);z-index:1}
+.at{min-width:980px}
+.tk{min-width:760px}
+.tk td.area{font-size:12px;color:var(--sub);min-width:16em}
+tr.tot th,tr.tot td{font-weight:900;border-top:2px solid var(--line)}
+.towns{font-size:12px;color:var(--sub);min-width:14em}
+td.st{white-space:nowrap}
+/* meter table (未婚率) */
+.mk{max-width:640px;width:100%;font-size:15px}
+.mk th,.mk td{padding:7px 8px}
+.mk td{width:40%}
+.mt{display:flex;align-items:center;gap:8px}
+.mt i{display:block;height:8px;border-radius:0 4px 4px 0;background:var(--bar);flex:none}
+.mt span{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.tip{position:fixed;z-index:20;max-width:280px;background:var(--ink);color:var(--bg);padding:8px 10px;border-radius:6px;font-size:13px;line-height:1.5;pointer-events:none;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+.tip b{font-size:16px}
+footer{background:light-dark(#1f1f1f,#0b0b0b);color:#e8e8e8;padding-block:34px 46px;font-size:14px}
+footer h2{font-size:22px;color:#fff}
+footer li{margin-bottom:8px}
+footer a{color:#fff}
+footer .fine{color:#bdbdbd;margin-top:18px}
+@media(max-width:760px){
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .two{grid-template-columns:minmax(0,1fr);gap:20px}
+ .chart{--lc:7.6em;--gp:8px}
+ .lab b{font-size:14px}
+ .trk em{font-size:14px;margin-left:3px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <p class="crumb"><a href="index.html">← 候補者ガイドに戻る</a></p>
+  <p class="kicker">千葉県八千代市議会議員選挙 2026｜有権者と地域のデータ</p>
+  <h1>八千代市の有権者は<br><span class="hero">170,890</span>人</h1>
+  <p class="lead">2026年12月1日時点の選挙人名簿の登録者数（八千代市選挙管理委員会）</p>
+  <div class="stats">
+   <div><b>83,459</b><span>男性</span></div>
+   <div><b>87,431</b><span>女性</span></div>
+   <div><b>+5,303</b><span>前回の市議選（165,587人）から</span></div>
+   <div><b>32.43%</b><span>前回2022年の投票率</span></div>
+  </div>
+  <p class="early">期日前投票は12月19日までに <b>28,965人</b>。前回の同じ時点（22,308人）より6,657人多くなっています。</p>
+ </div>
+</header>
+<nav class="wrap toc" aria-label="このページの目次">
+ <a href="#station">駅ごとの有権者数</a><a href="#feature">駅ごとの特徴</a><a href="#age">年齢</a><a href="#family">子育て・独身</a><a href="#tohyoku">投票区ごと</a><a href="#method">計算方法と出典</a>
+</nav>
+
+<section id="station">
+ <div class="wrap">
+  <h2>八千代緑が丘駅と八千代中央駅の周りに、有権者の4割</h2>
+  <p class="note">住まいから直線距離でいちばん近い駅で分けた推計です。勝田台駅と東葉勝田台駅は1つにまとめ、駅から2km以上離れた地域と、市外の駅のほうが近い地域は別にしました。100人単位に丸めています。</p>
+  <div class="chart" id="cVoters"></div>
+ </div>
+</section>
+
+<section id="feature" class="band">
+ <div class="wrap">
+  <h2>駅ごとの年齢・子育て・1人暮らし</h2>
+  <p class="note">項目を選ぶと、駅ごとの割合を大きい順に並べます。点線は市全体の値です。</p>
+  <div class="chips" id="metric" role="group" aria-label="比べる項目"></div>
+  <p class="mdesc" id="mdesc" aria-live="polite"></p>
+  <p class="msrc" id="msrc"></p>
+  <div class="chart" id="cMetric"></div>
+  <details>
+   <summary>表で見る（すべての項目）</summary>
+   <div class="scroll"><table class="at" id="tArea"></table></div>
+  </details>
+ </div>
+</section>
+
+<section id="age">
+ <div class="wrap two">
+  <div>
+   <h2>有権者の年代：50代が最も多い</h2>
+   <p class="note">18歳以上の住民179,113人（外国人を含む）の年代別の割合。住民基本台帳、2026年9月30日時点。</p>
+   <div class="chart" id="cAge"></div>
+  </div>
+  <div class="side">
+   <div class="tiles" id="ageTiles"></div>
+  </div>
+ </div>
+</section>
+
+<section id="family" class="band">
+ <div class="wrap">
+  <h2>子育て世帯は2割強、1人暮らしは3割強</h2>
+  <div class="tiles" id="famTiles"></div>
+  <h3>年代別の未婚率（市全体）</h3>
+  <p class="note">結婚したことがない人の割合。2020年国勢調査。15歳以上全体では男性<span id="mkm"></span>%、女性<span id="mkf"></span>%です。</p>
+  <table class="mk" id="tMikon"></table>
+  <p class="note" style="margin-top:14px">地区ごとの未婚率は国勢調査でも公表されていません。そのため駅ごとの比較では、独身の目安として「65歳未満の1人暮らし世帯の割合」を載せています（<a href="#feature">駅ごとの特徴</a>）。</p>
+ </div>
+</section>
+
+<section id="tohyoku">
+ <div class="wrap">
+  <h2>投票区ごとの有権者数（公式）</h2>
+  <p class="note">市内38の投票区の有権者数（2026年12月1日時点）と、前回2022年の市議選の投票率です（第11投票区は前回、別の施設が投票所でした）。前回の投票率は投票区によって23%から41%まで差がありました。最寄り駅は投票所の位置から見たもので、駅から2km以上の投票所は空欄です。</p>
+  <details>
+   <summary>38の投票区をすべて見る</summary>
+   <div class="scroll"><table class="tk" id="tTohyoku"></table></div>
+  </details>
+ </div>
+</section>
+
+<footer id="method">
+ <div class="wrap">
+  <h2>計算方法と出典</h2>
+  <ul>
+   <li><b>有権者数・投票区ごとの人数</b>：八千代市選挙管理委員会「<a href="https://www.city.yachiyo.lg.jp/uploaded/attachment/51693.pdf">選挙人名簿登録者数（令和8年12月1日登録）</a>」。投票日当日の有権者数は、開票のときに市が発表します。</li>
+   <li><b>期日前投票</b>：同「<a href="https://www.city.yachiyo.lg.jp/uploaded/attachment/52111.xlsx">期日前投票者数状況</a>」（12月19日まで）。<b>前回の投票率</b>：同「<a href="https://www.city.yachiyo.lg.jp/soshiki/53/11075.html">令和4年 八千代市議会議員一般選挙</a>」の投票率調べ。</li>
+   <li><b>年齢</b>：八千代市「<a href="https://www.city.yachiyo.lg.jp/soshiki/7/2001.html">町丁字別・年齢別人口</a>」（2026年9月30日現在、外国人を含む）。</li>
+   <li><b>子育て世帯・1人暮らし世帯・駅からの距離</b>：総務省「令和2年（2020年）国勢調査」の小地域集計と250mメッシュ統計（<a href="https://www.e-stat.go.jp/gis/statmap-search?type=1">e-Stat</a>）。<b>未婚率</b>：八千代市「<a href="https://www.city.yachiyo.lg.jp/soshiki/7/1997.html">各種統計データ（国勢調査）</a>」。</li>
+   <li><b>駅の位置</b>：オープンデータ（<a href="https://github.com/nagix/mini-tokyo-3d">Mini Tokyo 3D</a> の駅データ）。投票所の位置は市の投票所案内ページの地図から取りました。</li>
+   <li><b>駅ごとの推計の方法</b>：国勢調査の250mメッシュの人口から、町丁ごとに「どの駅に近い人が何割いるか」を出し、住民基本台帳の町丁別人口に掛けて駅ごとに足し上げました。推計有権者数は、18歳以上の人口から外国人（2020年国勢調査の町丁別の分布）を差し引き、市全体が170,890人になるよう調整したものです。町丁がまるごと入る投票区で公式の人数と比べると、差は±1%程度でした。子育て世帯と1人暮らし世帯は2020年時点の割合です。</li>
+  </ul>
+  <p class="fine">このページは推計を含みます。実際に通勤・通学で使う駅とは異なる場合があります。特定の候補者・政党を支持するものではありません。2026年12月19日作成。<a href="index.html">候補者ガイドに戻る</a></p>
+ </div>
+</footer>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script>
+const DATA={"areas":[{"id":"八千代緑が丘","name":"八千代緑が丘駅","line":"東葉高速線","voters":39300,"share":23.0,"young":30.6,"old":25.6,"age":43.7,"u6":2890,"kids":27.9,"solo":17.8,"soloall":27.8,"near":60,"towns":["大和田新田の一部","緑が丘西1","緑が丘1","高津の一部","緑が丘2","緑が丘3","緑が丘西5"]},{"id":"八千代中央","name":"八千代中央駅","line":"東葉高速線","voters":29700,"share":17.4,"young":29.8,"old":23.7,"age":44.8,"u6":1450,"kids":27.8,"solo":19.3,"soloall":26.2,"near":64,"towns":["大和田新田の一部","萱田","ゆりのき台3","萱田町の一部","ゆりのき台4","ゆりのき台1","ゆりのき台5"]},{"id":"八千代台","name":"八千代台駅","line":"京成本線","voters":26600,"share":15.6,"young":31.9,"old":29.1,"age":46.1,"u6":1480,"kids":18.1,"solo":27.5,"soloall":39.5,"near":79,"towns":["高津の一部","八千代台南1","八千代台南3","八千代台東1","八千代台北11","八千代台南2","八千代台西8"]},{"id":"勝田台","name":"勝田台駅・東葉勝田台駅","line":"京成本線・東葉高速線","voters":20200,"share":11.8,"young":28.1,"old":32.4,"age":48.7,"u6":860,"kids":18.8,"solo":21.7,"soloall":34.6,"near":78,"towns":["上高野の一部","勝田台1","勝田台3","勝田台7","勝田台南2","勝田台2","勝田台北2"]},{"id":"京成大和田","name":"京成大和田駅","line":"京成本線","voters":17800,"share":10.4,"young":25.8,"old":33.3,"age":48.8,"u6":700,"kids":19.8,"solo":20.2,"soloall":31.9,"near":80,"towns":["大和田","萱田町の一部","八千代台北12","八千代台東5","八千代台東6","八千代台北17","八千代台北15"]},{"id":"村上","name":"村上駅","line":"東葉高速線","voters":17900,"share":10.5,"young":30.7,"old":28.8,"age":47.2,"u6":790,"kids":19.9,"solo":23.5,"soloall":37.5,"near":89,"towns":["村上の一部","村上団地1街区","村上南1","村上団地2街区","村上南3","村上南5","村上南2"]},{"id":"市外","name":"市外の駅が最寄り","line":"志津・船橋日大前など","voters":7200,"share":4.2,"young":27.5,"old":26.4,"age":45.7,"u6":330,"kids":29.6,"solo":15.4,"soloall":22.9,"near":40,"towns":["上高野の一部","小池"]},{"id":"遠い","name":"駅から2km以上","line":"北部の地域","voters":12100,"share":7.1,"young":24.0,"old":38.3,"age":51.5,"u6":400,"kids":16.3,"solo":19.1,"soloall":36.8,"near":null,"towns":["米本","島田台","米本団地4街区","米本団地3街区","保品","米本団地5街区","神野"]}],"city":{"young":29.3,"old":28.7,"age":46.4,"pop":209046,"adults":179113,"u6":8885,"kids":22.6,"kids6":8.8,"solo":21.0,"soloall":32.3,"hh":85032},"ages":[{"label":"18〜29歳","n":27489,"pct":15.3},{"label":"30代","n":24936,"pct":13.9},{"label":"40代","n":27432,"pct":15.3},{"label":"50代","n":35217,"pct":19.7},{"label":"60代","n":22471,"pct":12.5},{"label":"70代","n":21947,"pct":12.3},{"label":"80歳以上","n":19621,"pct":11.0}],"mikon":[{"age":"20〜24歳","m":88.7,"f":87.4},{"age":"25〜29歳","m":61.2,"f":56.4},{"age":"30〜34歳","m":38.3,"f":30.0},{"age":"35〜39歳","m":29.7,"f":19.9},{"age":"40〜44歳","m":24.9,"f":16.1},{"age":"45〜49歳","m":24.8,"f":15.1},{"age":"50〜54歳","m":21.8,"f":13.4},{"age":"55〜59歳","m":17.5,"f":11.5},{"age":"60〜64歳","m":14.7,"f":7.6}],"mikonAll":{"m":30.1,"f":23.7},"tohyoku":[{"no":1,"place":"八千代台南保育園","area":"八千代台南1丁目～八千代台南3丁目","v":5313,"t":33.06,"st":"八千代台"},{"no":2,"place":"八千代台東小学校体育館","area":"八千代台東1丁目、八千代台東2丁目","v":2397,"t":35.81,"st":"八千代台"},{"no":3,"place":"八千代台近隣公園小体育館","area":"八千代台東3丁目～八千代台東6丁目","v":4580,"t":41.05,"st":"京成大和田"},{"no":4,"place":"愛宕公会堂","area":"八千代台西5丁目、八千代台西8丁目～八千代台西10丁目","v":3293,"t":32.93,"st":"八千代台"},{"no":5,"place":"八千代台文化センター（八千代台公民館）","area":"八千代台西1丁目～八千代台西4丁目、八千代台北1丁目～八千代台北6丁目、八千代台北8丁目","v":4432,"t":33.73,"st":"八千代台"},{"no":6,"place":"八千代台西小学校体育館","area":"八千代台西6丁目、八千代台西7丁目、八千代台北7丁目、八千代台北9丁目","v":2023,"t":30.63,"st":"八千代台"},{"no":7,"place":"北東自治会館","area":"八千代台北11丁目、八千代台北12丁目、八千代台北15丁目、八千代台北16丁目","v":4077,"t":34.99,"st":"京成大和田"},{"no":8,"place":"八千代中学校体育館","area":"八千代台北10丁目、八千代台北13丁目、八千代台北14丁目、八千代台北17丁目、高津の一部、高津東1丁目、高津東2丁目の一部、高津東3丁目の一部、高津東4丁目","v":4902,"t":32.42,"st":"京成大和田"},{"no":9,"place":"八千代市教育委員会庁舎会議室","area":"大和田の一部、萱田町の一部、村上の一部","v":4738,"t":32.24,"st":"京成大和田"},{"no":10,"place":"大和田南小学校体育館","area":"大和田の一部、高津の一部、大和田新田の一部","v":2611,"t":31.43,"st":"京成大和田"},{"no":11,"place":"市民会館","area":"萱田町の一部、萱田の一部、村上の一部","v":4101,"t":32.55,"st":"八千代中央"},{"no":12,"place":"大和田小学校体育館","area":"大和田の一部、萱田町の一部、萱田の一部、大和田新田の一部","v":3436,"t":35.46,"st":"八千代中央"},{"no":13,"place":"八千代市役所新館ロビー","area":"萱田町の一部、大和田新田の一部、ゆりのき台1丁目～ゆりのき台4丁目、萱田の一部","v":8823,"t":32.0,"st":"八千代中央"},{"no":14,"place":"東高津中学校体育館","area":"高津の一部、大和田新田の一部、高津東2丁目の一部、高津東3丁目の一部","v":4523,"t":30.59,"st":"八千代中央"},{"no":15,"place":"南高津小学校体育館","area":"高津団地3街区、高津の一部","v":4721,"t":30.86,"st":"八千代緑が丘"},{"no":16,"place":"高津小学校体育館","area":"高津団地1街区、高津団地2街区、高津の一部、大和田新田の一部","v":4396,"t":31.3,"st":"八千代台"},{"no":17,"place":"西高津小学校体育館","area":"高津団地5街区、高津団地6街区、高津団地7街区、高津の一部、大和田新田の一部","v":3532,"t":32.5,"st":"八千代緑が丘"},{"no":18,"place":"新木戸公会堂","area":"大和田新田の一部","v":5485,"t":30.13,"st":"八千代緑が丘"},{"no":19,"place":"大和田西小学校体育館","area":"萱田町の一部、大和田新田の一部","v":11720,"t":33.5,"st":"八千代中央"},{"no":20,"place":"萱田小学校体育館","area":"萱田町の一部、萱田の一部、大和田新田の一部、麦丸、ゆりのき台5丁目～ゆりのき台8丁目","v":6571,"t":31.0,"st":"八千代中央"},{"no":21,"place":"花輪公会堂","area":"吉橋の一部、尾崎","v":966,"t":29.99,"st":""},{"no":22,"place":"睦公民館","area":"桑納、桑橋、島田の一部、島田台の一部","v":1190,"t":32.34,"st":""},{"no":23,"place":"島田台協同館","area":"神久保、小池の一部、島田の一部、島田台の一部","v":836,"t":32.13,"st":""},{"no":24,"place":"保品公会堂","area":"神野、保品、堀の内","v":1318,"t":23.41,"st":""},{"no":25,"place":"旧阿蘇小学校体育館","area":"村上の一部、上高野の一部、下高野の一部、米本の一部","v":1872,"t":28.77,"st":""},{"no":26,"place":"旧米本小学校体育館","area":"米本団地3街区の一部、米本団地4街区の一部、米本団地5街区、米本の一部","v":2040,"t":26.33,"st":""},{"no":27,"place":"旧米本南小学校体育館","area":"米本団地1街区、米本団地2街区、米本団地3街区の一部、米本団地4街区の一部、米本の一部","v":2379,"t":32.69,"st":""},{"no":28,"place":"郷土博物館","area":"村上の一部、村上南1丁目の一部、村上南2丁目、村上南3丁目、村上南4丁目の一部、村上南5丁目の一部","v":6402,"t":30.0,"st":"村上"},{"no":29,"place":"村上東中学校体育館","area":"村上団地2街区、村上団地3街区、村上の一部、上高野の一部","v":2834,"t":36.67,"st":"村上"},{"no":30,"place":"村上中学校体育館","area":"村上団地1街区、村上の一部、村上南1丁目の一部、村上南5丁目の一部","v":5247,"t":36.11,"st":"村上"},{"no":31,"place":"村上東小学校体育館","area":"村上の一部、上高野の一部、下高野の一部","v":8561,"t":31.31,"st":"村上"},{"no":32,"place":"台町公会堂","area":"村上の一部、村上南4丁目の一部、村上南5丁目の一部、下市場1丁目、下市場2丁目、勝田台南3丁目の一部、勝田台北1丁目～勝田台北3丁目","v":6050,"t":30.09,"st":"東葉勝田台"},{"no":33,"place":"勝田台市民文化プラザ展示室","area":"勝田台1丁目、勝田台2丁目の一部、勝田台7丁目","v":4650,"t":30.88,"st":"勝田台"},{"no":34,"place":"勝田台中学校体育館","area":"勝田台2丁目の一部、勝田台3丁目、勝田の一部、勝田台南1丁目、勝田台南2丁目、勝田台南3丁目の一部","v":4558,"t":34.72,"st":"勝田台"},{"no":35,"place":"勝田台南小学校体育館","area":"勝田台4丁目～勝田台6丁目、勝田の一部","v":4255,"t":35.52,"st":"勝田台"},{"no":36,"place":"新木戸小学校体育館","area":"緑が丘1丁目～緑が丘5丁目、緑が丘西1丁目、緑が丘西2丁目、大和田新田の一部、吉橋の一部","v":15445,"t":33.69,"st":"八千代緑が丘"},{"no":37,"place":"大学町自治会館","area":"真木野、大学町1丁目～大学町6丁目、小池の一部、佐山、平戸、島田台の一部","v":2138,"t":31.89,"st":""},{"no":38,"place":"みどりが丘小学校体育館","area":"緑が丘西3丁目～緑が丘西8丁目","v":4475,"t":23.36,"st":"八千代緑が丘"}]};
+const $=id=>document.getElementById(id);
+const fmt=n=>Math.round(n).toLocaleString("ja-JP");
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const tip=$("tip");
+function showTip(row,ev){
+ tip.replaceChildren();
+ const b=el("b",null,row.dataset.v);tip.append(b,el("div",null,row.dataset.k));
+ if(row.dataset.x)tip.append(el("div",null,row.dataset.x));
+ tip.hidden=false;
+ const r=row.querySelector(".trk").getBoundingClientRect();
+ const w=tip.offsetWidth,h=tip.offsetHeight;
+ let x=ev&&ev.clientX!=null?ev.clientX+14:r.left+r.width/2;
+ let y=(ev&&ev.clientY!=null?ev.clientY:r.top)-h-10;
+ if(y<6)y=r.bottom+8;
+ x=Math.min(Math.max(6,x),innerWidth-w-6);
+ tip.style.left=x+"px";tip.style.top=y+"px";
+}
+function hideTip(){tip.hidden=true}
+/* bars(container, rows[{k,sub,val,label,x}], {max, ref, refLabel}) */
+function bars(box,rows,o){
+ box.replaceChildren();
+ const max=o.max;box.style.setProperty("--rs",o.rs||"4.6em");
+ if(o.ref!=null){
+  const rl=el("div","reflab");const s=el("span",null,o.refLabel);s.style.setProperty("--p",o.ref/max);rl.append(s);box.append(rl);
+ }
+ rows.forEach(r=>{
+  const row=el("div","row");row.tabIndex=0;row.setAttribute("role","group");
+  row.setAttribute("aria-label",`${r.k}：${r.label}${r.x?"。"+r.x:""}`);
+  row.dataset.k=r.k;row.dataset.v=r.label;if(r.x)row.dataset.x=r.x;
+  const lab=el("div","lab");lab.append(el("b",null,r.k));if(r.sub)lab.append(el("small",null,r.sub));
+  const trk=el("div","trk");const bar=el("i");bar.style.setProperty("--p",r.val/max);
+  trk.append(bar,el("em",null,r.label));
+  row.append(lab,trk);
+  row.addEventListener("pointermove",e=>showTip(row,e));row.addEventListener("pointerleave",hideTip);
+  row.addEventListener("focus",()=>showTip(row));row.addEventListener("blur",hideTip);
+  box.append(row);
+ });
+ if(o.ref!=null){const ln=el("span","refline");ln.style.setProperty("--p",o.ref/max);box.append(ln)}
+}
+addEventListener("scroll",hideTip,{passive:true});
+const A=DATA.areas,C=DATA.city;
+const short=a=>a.name.replace(/駅$/,"");
+/* 1. voters */
+bars($("cVoters"),[...A].sort((a,b)=>b.voters-a.voters).map(a=>({k:a.name,sub:a.line,val:a.voters,label:"約"+fmt(a.voters)+"人",
+ x:`有権者全体の${a.share}%`+(a.near!=null?`。駅から1km以内に住む人は${a.near}%`:"")+`。主な町丁：${a.towns.slice(0,4).join("、")}`})),{max:Math.max(...A.map(a=>a.voters)),rs:"6.6em"});
+/* 2. metrics */
+const M=[
+ {id:"kids",t:"子育て世帯",u:"%",d:"18歳未満の子どもがいる世帯の割合。",s:"2020年国勢調査から推計。",c:C.kids},
+ {id:"solo",t:"1人暮らし（65歳未満）",u:"%",d:"65歳未満の人が1人で暮らす世帯の割合。独身の人の多さの目安です。",s:"2020年国勢調査から推計。高齢の1人暮らしを含めた割合は表にあります。",c:C.solo},
+ {id:"young",t:"18〜39歳の割合",u:"%",d:"18歳以上の住民のうち、18〜39歳の人の割合。",s:"住民基本台帳（2026年9月30日）から推計。",c:C.young},
+ {id:"old",t:"65歳以上の割合",u:"%",d:"18歳以上の住民のうち、65歳以上の人の割合。",s:"住民基本台帳（2026年9月30日）から推計。",c:C.old},
+ {id:"age",t:"平均年齢",u:"歳",d:"子どもを含む全住民の平均年齢。",s:"住民基本台帳（2026年9月30日）から推計。",c:C.age},
+ {id:"near",t:"駅から1km以内",u:"%",d:"その駅を最寄りとする人のうち、駅から1km以内に住む人の割合。",s:"2020年国勢調査の250mメッシュから計算。",c:null},
+];
+let cur="kids";
+const val=(m,v)=>m.u==="歳"?v.toFixed(1)+"歳":m.id==="near"?v+"%":v.toFixed(1)+"%";
+const place=a=>a.id==="市外"?"市外の駅が最寄りの地域":a.id==="遠い"?"駅から2km以上の地域":a.name+"の周辺";
+function metric(){
+ const m=M.find(x=>x.id===cur);
+ $("metric").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===cur));
+ const rows=A.filter(a=>a[m.id]!=null).sort((a,b)=>b[m.id]-a[m.id]);
+ const hi=rows[0],lo=rows[rows.length-1];
+ const d=$("mdesc");d.replaceChildren(document.createTextNode(m.d+"最も高いのは"),el("b",null,`${place(hi)}（${val(m,hi[m.id])}）`),document.createTextNode("、最も低いのは"),el("b",null,`${place(lo)}（${val(m,lo[m.id])}）`),document.createTextNode("です。"));
+ $("msrc").textContent=m.s;
+ const mx=Math.max(...rows.map(a=>a[m.id]),m.c||0);
+ bars($("cMetric"),rows.map(a=>({k:a.name,sub:a.line,val:a[m.id],label:val(m,a[m.id]),x:m.c!=null?`市全体は${val(m,m.c)}`:null})),
+  {max:mx,ref:m.c,refLabel:m.c!=null?`市全体 ${val(m,m.c)}`:null});
+}
+M.forEach(m=>{const b=el("button",null,m.t);b.type="button";b.dataset.m=m.id;b.addEventListener("click",()=>{cur=m.id;metric()});$("metric").append(b)});
+metric();
+/* area table */
+(function(){
+ const t=$("tArea");const th=el("thead");const hr=el("tr");
+ ["","推計有権者","割合","18〜39歳","65歳以上","平均年齢","子育て世帯","1人暮らし（65歳未満）","1人暮らし（全体）","駅1km以内","主な町丁"].forEach((h,i)=>{const c=el("th",i>0&&i<10?"n":null,h);c.scope="col";hr.append(c)});
+ th.append(hr);const tb=el("tbody");
+ A.forEach(a=>{const r=el("tr");const n=el("th",null,a.name);n.scope="row";r.append(n);
+  [ "約"+fmt(a.voters),a.share+"%",a.young+"%",a.old+"%",a.age.toFixed(1)+"歳",a.kids+"%",a.solo+"%",a.soloall+"%",a.near!=null?a.near+"%":"—"].forEach(v=>r.append(el("td","n",v)));
+  r.append(el("td","towns",a.towns.join("、")));tb.append(r)});
+ const r=el("tr","tot");const n=el("th",null,"市全体");n.scope="row";r.append(n);
+ ["170,890","100%",C.young+"%",C.old+"%",C.age.toFixed(1)+"歳",C.kids+"%",C.solo+"%",C.soloall+"%","—"].forEach(v=>r.append(el("td","n",v)));r.append(el("td","towns",""));tb.append(r);
+ t.append(th,tb);
+})();
+/* 3. age */
+bars($("cAge"),DATA.ages.map(a=>({k:a.label,val:a.pct,label:a.pct+"%",x:fmt(a.n)+"人"})),{max:Math.max(...DATA.ages.map(a=>a.pct))});
+const tile=(box,lab,v,small)=>{const d=el("div","tile");d.append(el("span",null,lab),el("b",null,v));if(small)d.append(el("small",null,small));box.append(d)};
+tile($("ageTiles"),"18〜39歳の割合",C.young+"%","18歳以上の住民のうち");
+tile($("ageTiles"),"65歳以上の割合",C.old+"%","18歳以上の住民のうち");
+tile($("ageTiles"),"平均年齢",C.age.toFixed(1)+"歳","子どもを含む全住民（209,046人）");
+/* 4. family */
+tile($("famTiles"),"子育て世帯（18歳未満の子がいる）",C.kids+"%","全85,032世帯のうち・2020年");
+tile($("famTiles"),"小学校入学前の子がいる世帯",C.kids6+"%","6歳未満の子がいる世帯・2020年");
+tile($("famTiles"),"1人暮らし世帯",C.soloall+"%",`65歳未満の1人暮らしは${C.solo.toFixed(1)}%・2020年`);
+tile($("famTiles"),"0〜5歳の子ども",fmt(C.u6)+"人","2026年9月30日");
+$("mkm").textContent=DATA.mikonAll.m;$("mkf").textContent=DATA.mikonAll.f;
+(function(){
+ const t=$("tMikon");const th=el("thead");const hr=el("tr");
+ [["年齢",null],["男性",null],["女性",null]].forEach(([h])=>{const c=el("th",null,h);c.scope="col";hr.append(c)});th.append(hr);
+ const tb=el("tbody");
+ DATA.mikon.filter(m=>m.age!=="60〜64歳"&&m.age!=="55〜59歳").forEach(m=>{const r=el("tr");const a=el("th",null,m.age);a.scope="row";r.append(a);
+  [m.m,m.f].forEach(v=>{const td=el("td");const w=el("div","mt");const i=el("i");i.style.width=(v*0.9)+"px";w.append(i,el("span",null,v.toFixed(1)+"%"));td.append(w);r.append(td)});tb.append(r)});
+ t.append(th,tb);
+})();
+/* 5. 投票区 */
+(function(){
+ const t=$("tTohyoku");const th=el("thead");const hr=el("tr");
+ [["区",1],["投票所",0],["区域",0],["有権者数",1],["前回投票率",1],["最寄り駅",0]].forEach(([h,n])=>{const c=el("th",n?"n":null,h);c.scope="col";hr.append(c)});th.append(hr);
+ const tb=el("tbody");let sum=0;
+ DATA.tohyoku.forEach(v=>{sum+=v.v;const r=el("tr");const a=el("th","n","第"+v.no);a.scope="row";r.append(a,el("td",null,v.place),el("td","area",v.area),el("td","n",fmt(v.v)),el("td","n",v.t.toFixed(2)+"%"),el("td","st",v.st?v.st+"駅":""));tb.append(r)});
+ const r=el("tr","tot");const a=el("th",null,"合計");a.scope="row";r.append(a,el("td"),el("td"),el("td","n",fmt(sum)),el("td","n","32.43%"),el("td"));tb.append(r);
+ t.append(th,tb);
+})();
+</script>
+</body>
+</html>
