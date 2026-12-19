@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>八千代市議選2026 候補者ガイド</title>
-<meta name="claude:search" content="2026年12月20日投開票の千葉県八千代市議会議員選挙の候補者41人のガイド。選挙公報の主張、実績、市議会での質問、経歴、公式サイトとSNSを候補者ごとの詳細ページにまとめ、党派・現職新人で絞り込み、名前やキーワードで検索できる。">
+<meta name="claude:search" content="2026年12月20日投開票の千葉県八千代市議会議員選挙の候補者41人のガイド。選挙公報の主張、実績、市議会での質問、経歴、公式サイトとSNSを候補者ごとの詳細ページにまとめ、党派・現職新人で絞り込み、名前やキーワードで検索できる。争点ごとに公報で触れている候補者を一覧にし、最大3人を選んで主張・実績・議会での質問・SNSを横並びで比較できる。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
@@ -71,7 +71,50 @@ h2{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:0 0 18px;font-weight:9
 .clinks a{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;font-weight:700;text-decoration:none;background:var(--card)}
 .clinks a:hover,.clinks a:focus-visible{border-color:var(--red);color:var(--redt)}
 .nolink{font-size:13px;color:var(--sub);margin:12px 0 0}
-.more{margin-top:auto;padding-top:12px}
+.more{margin-top:auto;padding-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cmpbtn{font:inherit;font-size:14px;font-weight:700;min-height:44px;padding:8px 14px;border:1px solid var(--ink);border-radius:6px;background:var(--card);color:var(--ink);cursor:pointer}
+.cmpbtn:hover{border-color:var(--red);color:var(--redt)}
+.cmpbtn[aria-pressed=true]{background:var(--band);border-style:dashed}
+.cmpbtn:focus-visible,.rm:focus-visible,.cbar :focus-visible,.pick select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.h3{font-size:clamp(19px,2.3vw,23px);font-weight:900;margin:32px 0 6px;line-height:1.3}
+.h3:first-of-type{margin-top:8px}
+#themeCount{margin:4px 0 0;font-size:15px}
+.tlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:12px}
+.trow{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:6px;padding:12px 14px;display:flex;flex-direction:column}
+.trow h4{margin:0;font-size:17px;font-weight:900;line-height:1.3}
+.trow h4 a{text-decoration:none}
+.trow h4 a:hover{text-decoration:underline}
+.trow .tags{margin:6px 0 6px}
+.trow ul{margin:0 0 10px;padding-left:1.2em;font-size:14px}
+.trow .cmpbtn{margin-top:auto;align-self:flex-start;font-size:13px;min-height:40px;padding:6px 12px}
+mark{background:light-dark(#ffe08a,#6b5200);color:inherit;padding:0 1px;border-radius:2px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0 14px}
+.pick label{font-size:13px;font-weight:700;color:var(--sub);display:grid;gap:4px}
+.pick select{font:inherit;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);min-height:44px;width:100%}
+.ctable{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+.ctable table{border-collapse:collapse;width:100%;min-width:calc(112px + var(--n) * 250px);font-size:14px;table-layout:fixed}
+.ctable th,.ctable td{border-bottom:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+.ctable tbody tr:last-child>*{border-bottom:0}
+.ctable tbody th,.ctable .corner{position:sticky;left:0;background:var(--card);z-index:1;width:112px}
+.ctable tbody th{color:var(--sub);font-weight:700;font-size:13px}
+.ctable thead th{border-top:6px solid var(--c);font-size:18px;font-weight:900;line-height:1.3}
+.ctable thead small{font-size:13px;color:var(--sub)}
+.ctable thead a{text-decoration:none}
+.ctable thead a:hover{text-decoration:underline}
+.ctable td ul{margin:0;padding-left:1.1em}
+.ctable td li{margin-bottom:4px}
+.ctable .tags{margin:0}
+.ctable .clinks{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0;font-size:13px}
+.cq{margin:0 0 8px}
+.rm{font:inherit;font-size:13px;font-weight:700;min-height:32px;padding:2px 10px;margin-left:4px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--sub);cursor:pointer;vertical-align:middle}
+.rm:hover{border-color:var(--red);color:var(--redt)}
+.cbar{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:20;width:min(760px,calc(100% - 24px));background:#141414;color:#fff;border-radius:10px;padding:10px 12px 10px 16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;box-shadow:0 6px 24px #0005;flex-wrap:nowrap}
+.cbar p{margin:0;flex:1 1 auto;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cbar p.warn{white-space:normal}
+.cbar a,.cbar button{flex:none}
+.cbar a,.cbar button{font:inherit;font-size:14px;font-weight:700;min-height:44px;padding:6px 16px;border-radius:6px;border:0;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.cbar a{background:var(--red);color:#fff}
+.cbar button{background:#3a3a3a;color:#fff}
 .more a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;font-size:15px}
 .more a:hover{background:var(--red);color:#fff}
 footer{background:#141414;color:#ddd;font-size:14px}
@@ -123,6 +166,7 @@ footer ul{padding-left:1.2em}
 .dsec a,.srcs a,.note a{overflow-wrap:anywhere}
 a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 @media(max-width:860px){header .wrap,.two,.dgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.pick{grid-template-columns:minmax(0,1fr)}.cbar{padding:8px 8px 8px 12px;gap:6px}.cbar a,.cbar button{padding:6px 12px}}
 @media(max-width:480px){.grid strong{font-size:11px}.grid{grid-template-columns:repeat(6,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
@@ -182,13 +226,34 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
   <div class="cards" id="cards"></div>
  </div>
 </section>
+
+<section id="compare" class="band">
+ <div class="wrap">
+  <h2>候補者を比べる</h2>
+  <h3 class="h3">争点で比べる</h3>
+  <p class="note">選んだ争点について、選挙公報で触れている候補者と、その記載を並べます。公報の要約文に含まれる言葉で機械的に分けています。書いていない＝反対ではありません。</p>
+  <div class="chips" id="themeChips" style="margin-top:12px"></div>
+  <p id="themeCount"></p>
+  <div class="tlist" id="themeList"></div>
+  <h3 class="h3">並べて比べる（最大3人）</h3>
+  <p class="note">一覧や詳細ページの「＋ 比較に追加」か、下の欄で選んでください。</p>
+  <div class="pick" id="pick"></div>
+  <div class="ctable" id="ctable"></div>
+ </div>
+</section>
 </div>
 
 <main id="detail" hidden></main>
 
+<div class="cbar" id="cbar" hidden>
+ <p id="cbarText" aria-live="polite"></p>
+ <a href="#compare">比較を見る</a>
+ <button type="button" id="cbarClear">クリア</button>
+</div>
+
 <footer>
  <div class="wrap">
-  <p><b>このページについて</b>　特定の候補者・政党を支持するものではありません。全員を同じ項目で並べています。氏名・年齢・党派・職業・住まいは八千代市選挙管理委員会の届出一覧、主張と経歴は選挙公報、前回得票と期数は選挙情報サイト（議ins・地方選挙News）、議会での質問は市議会だより（2026年2月〜11月発行の4号）からの要約です。「実績」は本人・所属政党の申告で、第三者が確認したものではありません。SNSは本人の公式サイト・政党サイト・届出書類に載っているものだけを載せ、ブログ・note・公式サイトの新着は公式RSSから12月19日時点で取得しています。投票の前に選挙公報の原文もご確認ください。</p>
+  <p><b>このページについて</b>　特定の候補者・政党を支持するものではありません。全員を同じ項目で並べています。氏名・年齢・党派・職業・住まいは八千代市選挙管理委員会の届出一覧、主張と経歴は選挙公報、前回得票と期数は選挙情報サイト（議ins・地方選挙News）、議会での質問は市議会だより（2026年2月〜11月発行の4号）からの要約です。「実績」は本人・所属政党の申告で、第三者が確認したものではありません。SNSは本人の公式サイト・政党サイト・届出書類に載っているものだけを載せ、ブログ・note・公式サイトの新着は公式RSSから12月19日時点で取得しています。「争点で比べる」は公報の要約文に含まれる言葉で機械的に分けたものです。投票の前に選挙公報の原文もご確認ください。</p>
   <ul>
    <li><a href="https://www.city.yachiyo.lg.jp/uploaded/attachment/51895.pdf">八千代市 選挙公報（PDF）</a> / <a href="https://www.city.yachiyo.lg.jp/uploaded/attachment/51889.pdf">立候補者一覧（PDF）</a> / <a href="https://www.city.yachiyo.lg.jp/soshiki/53/">八千代市選挙管理委員会</a></li>
    <li><a href="https://www.city.yachiyo.lg.jp/site/yachiyosigikai/4154.html">八千代市議会だより</a></li>
@@ -472,6 +537,12 @@ const stLabel=d=>S[d.st]+(d.terms?` ${d.terms}期`:"");
 const prevText=d=>d.votes?`${d.votes.toLocaleString()}票${d.rank?`（${d.rank}位で当選）`:d.st==="新"?"（落選）":""}`:"";
 const ul=a=>`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
 const BASE=document.title;
+// 争点：[名前, 公報の要約文から探す言葉]
+const THEMES=[["東葉高速","東葉"],["給食費","給食"],["公共交通","デマンド|乗合|乗り合い|コミュニティバス|ぐるっと号|公共交通|交通手段|タクシー券|移動支援|移動手段"],["防災・防犯","浸水|冠水|豪雨|水害|調整池|防災|避難|災害|耐震|防犯|特殊詐欺"],["子育て・保育","子育て|保育|学童|待機児童|産後|病児|5歳児|妊"],["学校・教育","学校|教育|校舎|通学路|教員|教科書|体育館|学力"],["不登校・居場所","不登校|居場所|学びの"],["高齢者・介護","高齢|介護|認知症|フレイル|見守り|孤立|補聴器|成年後見"],["医療・健康","医療|健診|検診|ワクチン|健康|小児"],["外国人・多文化","外国人|移民|多文化|帰化"],["財政・税","財政|税|予算|決算|行政改革|ムダ|見える化|政務活動費"],["まちづくり・経済","駅|企業誘致|商店|空き店舗|創業|起業|中小企業|にぎわい|再開発|観光|農"],["デジタル・窓口","デジタル|AI|書かない|行かない|スマホ|手続き"],["自然・環境","自然|谷津|里山|ソーラー|太陽光|蓄電|脱炭素|オーガニック|気候|SDGs|景観|水辺"]];
+state.theme=0;
+let cmp=[];
+const byNo=n=>D.find(d=>d.no===n);
+const cmpBtn=no=>`<button type="button" class="cmpbtn" data-cmp="${no}" aria-pressed="${cmp.includes(no)}">${cmp.includes(no)?"✓ 比較中（外す）":"＋ 比較に追加"}</button>`;
 
 $("legend").innerHTML=parties.map(p=>`<span style="--c:${P[p]}">${p}</span>`).join("");
 const bar=(label,n,max,c)=>`<div><span>${label}</span><s style="width:${n/max*100}%;--c:${c}"></s><em>${n}</em></div>`;
@@ -498,7 +569,7 @@ function card(d){
  <div class="tags"><span class="p">${esc(d.party)}</span><span class="st">${stLabel(d)}</span><span>${d.age}歳</span></div>
  <p class="meta">${esc(d.job)}・${esc(d.area)}在住</p>${prev}${kw}
  ${d.s?`<p class="slogan">「${esc(d.s)}」</p>`:""}${ul(d.k.slice(0,3))}${links}
- <p class="more"><a href="#c${d.no}" aria-label="${esc(d.name)}の詳細を見る">詳しく見る →</a></p></article>`;
+ <p class="more"><a href="#c${d.no}" aria-label="${esc(d.name)}の詳細を見る">詳しく見る →</a>${cmpBtn(d.no)}</p></article>`;
 }
 
 function render(){
@@ -531,11 +602,53 @@ function detail(d){
    ${d.real?`<p class="real">議会での表記：${esc(d.real)}</p>`:""}
    <div class="tags"><span class="p">${esc(d.party)}</span><span class="st">${stLabel(d)}</span><span>${d.age}歳</span>${d.kw.map(x=>`<span>${esc(x)}</span>`).join("")}</div>
    ${d.s?`<p class="dslogan">「${esc(d.s)}」</p>`:""}
+   <p class="more" style="margin-top:16px">${cmpBtn(d.no)}</p>
   </div>
   <div class="dgrid"><div>${main}</div><div>${side}</div></div>
   <nav class="pn" aria-label="前後の候補者">${pn(pv,"pv","← 前の候補者")}${pn(nx,"nx","次の候補者 →")}</nav>
  </div>`;
 }
+
+function themes(){
+ $("themeChips").innerHTML=THEMES.map(([n],i)=>`<button type="button" data-k="theme" data-v="${i}" aria-pressed="${state.theme===i}">${n}</button>`).join("");
+ const [name,pat]=THEMES[state.theme],re=new RegExp(pat),rg=new RegExp(pat,"g");
+ const hits=D.map(d=>[d,[...(d.s?[`「${d.s}」`]:[]),...d.k].filter(x=>re.test(x))]).filter(([,a])=>a.length);
+ $("themeCount").innerHTML=`<b>${esc(name)}</b>：41人中 <b>${hits.length}人</b>が選挙公報で触れています`;
+ $("themeList").innerHTML=hits.map(([d,a])=>`<div class="trow" style="--c:${P[d.party]}"><h4><a href="#c${d.no}">No.${d.no} ${esc(d.name)}</a></h4><div class="tags"><span class="p">${esc(d.party)}</span><span class="st">${stLabel(d)}</span></div><ul>${a.map(x=>`<li>${esc(x).replace(rg,m=>`<mark>${m}</mark>`)}</li>`).join("")}</ul>${cmpBtn(d.no)}</div>`).join("");
+}
+$("pick").innerHTML=[0,1,2].map(i=>`<label>${i+1}人目<select id="pick${i}"><option value="">— 候補者を選ぶ —</option>${D.map(d=>`<option value="${d.no}">No.${d.no} ${esc(d.name)}（${esc(d.party)}）</option>`).join("")}</select></label>`).join("");
+function ctable(){
+ if(!cmp.length)return `<p class="empty" style="padding:16px">まだ選ばれていません。選ぶと、ここに主張・実績・議会での質問・SNSを横に並べて表示します。</p>`;
+ const ds=cmp.map(byNo);
+ const rows=[["党派・区分",d=>`<div class="tags"><span class="p" style="--c:${P[d.party]}">${esc(d.party)}</span><span class="st">${stLabel(d)}</span><span>${d.age}歳</span></div>`],
+  ["職業・住まい",d=>`${esc(d.job)}・${esc(d.area)}`],
+  ["前回2022年",d=>d.votes?esc(prevText(d)):"—"],
+  ["市議会の会派",d=>d.kh?esc(d.kh):"—"],
+  ["公報の標語",d=>d.s?`<b>「${esc(d.s)}」</b>`:"—"],
+  ["公報の主張",d=>d.k.length?ul(d.k):"—"],
+  ["実績（申告）",d=>d.r.length?ul(d.r):"—"],
+  ["市議会での質問",d=>d.g.length?d.g.slice(0,2).map(([t,x])=>`<p class="cq"><b>${esc(t)}議会</b>　${esc(x)}</p>`).join(""):esc(d.st==="現"?(d.gn||"この期間の市議会だよりに掲載なし"):"現職のみ")],
+  ["公式サイト・SNS",d=>d.w.length?`<ul class="clinks">${d.w.map(([l,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(short(l))} ↗</a></li>`).join("")}</ul>`:"公式に確認できたものはありません"]];
+ return `<table style="--n:${ds.length}"><thead><tr><td class="corner"></td>${ds.map(d=>`<th scope="col" style="--c:${P[d.party]}"><small>No.${d.no}</small><br><a href="#c${d.no}">${esc(d.name)}</a><button type="button" class="rm" data-rm="${d.no}" aria-label="${esc(d.name)}を比較から外す">外す</button></th>`).join("")}</tr></thead><tbody>${rows.map(([h,f])=>`<tr><th scope="row">${h}</th>${ds.map(d=>`<td>${f(d)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+let flashT=0;
+function syncCmp(){
+ document.querySelectorAll(".cmpbtn").forEach(b=>{const on=cmp.includes(+b.dataset.cmp);b.setAttribute("aria-pressed",on);b.textContent=on?"✓ 比較中（外す）":"＋ 比較に追加"});
+ [0,1,2].forEach(i=>$("pick"+i).value=cmp[i]||"");
+ $("ctable").innerHTML=ctable();
+ $("cbar").hidden=!cmp.length;
+ clearTimeout(flashT);flashT=0;
+ $("cbarText").classList.remove("warn");
+ $("cbarText").textContent=`${cmp.length}/3人を比較中：${cmp.map(n=>byNo(n).name).join("・")}`;
+ document.body.style.paddingBottom=cmp.length?"84px":"";
+}
+function toggle(no){
+ if(cmp.includes(no))cmp=cmp.filter(x=>x!==no);
+ else if(cmp.length<3)cmp.push(no);
+ else{clearTimeout(flashT);$("cbarText").classList.add("warn");$("cbarText").textContent="比較は3人までです。どれかを外してから追加してください。";flashT=setTimeout(()=>{flashT=0;syncCmp()},3000);return}
+ syncCmp();
+}
+$("pick").addEventListener("change",()=>{cmp=[...new Set([0,1,2].map(i=>+$("pick"+i).value).filter(Boolean))];syncCmp()});
 
 let last=0;
 function route(){
@@ -551,7 +664,12 @@ function route(){
  }else{
   $("detail").hidden=true;$("listView").hidden=false;
   document.title=BASE;
-  if(last){
+  const cm=location.hash.match(/^#compare(?:=([\d,]+))?$/);
+  if(cm){
+   if(cm[1]){cmp=[...new Set(cm[1].split(",").map(Number).filter(n=>byNo(n)))].slice(0,3);syncCmp()}
+   $("compare").scrollIntoView({behavior:"instant"});
+   last=0;
+  }else if(last){
    let el=$("card-"+last);
    if(!el){state.party="";state.st="";state.q="";$("q").value="";render();el=$("card-"+last)}
    document.querySelectorAll(".card.seen").forEach(x=>x.classList.remove("seen"));
@@ -564,13 +682,23 @@ function route(){
 
 document.addEventListener("click",e=>{
  const c=e.target.closest(".chips button");
- if(c){state[c.dataset.k]=c.dataset.v;render()}
+ if(c){
+  const k=c.dataset.k,v=c.dataset.v;
+  if(k==="theme"){state.theme=+v;themes()}else{state[k]=v;render()}
+  document.querySelector(`.chips button[data-k="${k}"][data-v="${CSS.escape(v)}"]`)?.focus();
+  return;
+ }
+ const t=e.target.closest("[data-cmp],[data-rm]");
+ if(t){toggle(+(t.dataset.cmp||t.dataset.rm));return}
+ if(e.target.closest("#cbarClear")){cmp=[];syncCmp()}
 });
 $("q").addEventListener("input",e=>{state.q=e.target.value.trim();render()});
 $("sort").addEventListener("change",e=>{state.sort=e.target.value;render()});
 addEventListener("hashchange",route);
 addEventListener("claude:export",e=>e.detail.setRows("#cards",D.map(d=>({"番号":d.no,"氏名":d.name,"議会での表記":d.real,"年齢":d.age,"党派":d.party,"区分":stLabel(d),"職業":d.job,"住まい":d.area,"前回得票":d.votes||"","公報の標語":d.s,"公報の主張":d.k.join("／"),"実績（申告）":d.r.join("／"),"経歴":d.c.join("／"),"市議会での質問":d.g.map(([t,x])=>`${t}：${x}`).join("／"),"サイト・SNS":d.w.map(([l,u])=>`${l} ${u}`).join(" "),"最近の投稿":d.rs.map(([t,x])=>`${t} ${x}`).join("／")}))));
 render();
+themes();
+syncCmp();
 route();
 }
 </script>
