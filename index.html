@@ -67,6 +67,10 @@ h2{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:0 0 18px;font-weight:9
 .prev b{font-size:18px}
 .slogan{font-weight:900;font-size:16px;line-height:1.45;margin:4px 0 8px}
 .card ul{margin:0 0 4px;padding-left:1.2em;font-size:15px}
+.card .clinks{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:12px 0 0;font-size:13px}
+.clinks a{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;font-weight:700;text-decoration:none;background:var(--card)}
+.clinks a:hover,.clinks a:focus-visible{border-color:var(--red);color:var(--redt)}
+.nolink{font-size:13px;color:var(--sub);margin:12px 0 0}
 .more{margin-top:auto;padding-top:12px}
 .more a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;font-size:15px}
 .more a:hover{background:var(--red);color:#fff}
@@ -485,13 +489,15 @@ const norm=s=>s.replace(/\s/g,"");
 const hay=d=>norm([d.name,d.real,d.area,d.job,d.party,d.s,...d.kw,...d.k,...d.r,...d.c,d.kh,...d.g.map(x=>x[1])].join(" "));
 const match=d=>(!state.party||d.party===state.party)&&(!state.st||d.st===state.st)&&(!state.q||hay(d).includes(norm(state.q)));
 
+const short=l=>l.replace(/^.*紹介ページ$/,m=>m.startsWith("会派")?"会派ページ":"党ページ").replace(/（.*）$/,"");
 function card(d){
+ const links=d.w.length?`<ul class="clinks" aria-label="${esc(d.name)}の公式サイト・SNS">${d.w.map(([l,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(short(l))} ↗</a></li>`).join("")}</ul>`:`<p class="nolink">公式サイト・SNS：公式に確認できたものはありません</p>`;
  const prev=d.votes?`<p class="prev">前回2022年 <b>${prevText(d)}</b></p>`:"";
  const kw=d.kw.length?`<div class="tags">${d.kw.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:"";
  return `<article class="card" id="card-${d.no}" style="--c:${P[d.party]}"><div class="top"><span class="no">No.${d.no}</span><h3><a href="#c${d.no}">${esc(d.name)}</a></h3></div>
  <div class="tags"><span class="p">${esc(d.party)}</span><span class="st">${stLabel(d)}</span><span>${d.age}歳</span></div>
  <p class="meta">${esc(d.job)}・${esc(d.area)}在住</p>${prev}${kw}
- ${d.s?`<p class="slogan">「${esc(d.s)}」</p>`:""}${ul(d.k.slice(0,3))}
+ ${d.s?`<p class="slogan">「${esc(d.s)}」</p>`:""}${ul(d.k.slice(0,3))}${links}
  <p class="more"><a href="#c${d.no}" aria-label="${esc(d.name)}の詳細を見る">詳しく見る →</a></p></article>`;
 }
 
