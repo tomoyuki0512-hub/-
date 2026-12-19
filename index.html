@@ -105,6 +105,10 @@ footer ul{padding-left:1.2em}
 .sns a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;background:var(--card)}
 .sns a:hover{border-color:var(--red);color:var(--redt)}
 .empty{color:var(--sub);font-size:15px;margin:0}
+.rh{font-size:15px;margin:18px 0 6px}
+.rs{list-style:none;padding:0!important;margin:0;font-size:15px}
+.rs li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;padding:6px 0;border-top:1px solid var(--line)}
+.rs time{color:var(--sub);font-weight:700;font-variant-numeric:tabular-nums}
 .srcs{font-size:14px}
 .pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:8px 0 48px}
 .pn a{display:block;border:1px solid var(--line);border-radius:6px;padding:12px 16px;text-decoration:none;min-height:44px}
@@ -180,7 +184,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 
 <footer>
  <div class="wrap">
-  <p><b>このページについて</b>　特定の候補者・政党を支持するものではありません。全員を同じ項目で並べています。氏名・年齢・党派・職業・住まいは八千代市選挙管理委員会の届出一覧、主張と経歴は選挙公報、前回得票と期数は選挙情報サイト（議ins・地方選挙News）、議会での質問は市議会だより（2026年2月〜11月発行の4号）からの要約です。「実績」は本人・所属政党の申告で、第三者が確認したものではありません。SNSは本人の公式サイト・政党サイト・届出書類に載っているものだけを載せています。投票の前に選挙公報の原文もご確認ください。</p>
+  <p><b>このページについて</b>　特定の候補者・政党を支持するものではありません。全員を同じ項目で並べています。氏名・年齢・党派・職業・住まいは八千代市選挙管理委員会の届出一覧、主張と経歴は選挙公報、前回得票と期数は選挙情報サイト（議ins・地方選挙News）、議会での質問は市議会だより（2026年2月〜11月発行の4号）からの要約です。「実績」は本人・所属政党の申告で、第三者が確認したものではありません。SNSは本人の公式サイト・政党サイト・届出書類に載っているものだけを載せ、ブログ・note・公式サイトの新着は公式RSSから12月19日時点で取得しています。投票の前に選挙公報の原文もご確認ください。</p>
   <ul>
    <li><a href="https://www.city.yachiyo.lg.jp/uploaded/attachment/51895.pdf">八千代市 選挙公報（PDF）</a> / <a href="https://www.city.yachiyo.lg.jp/uploaded/attachment/51889.pdf">立候補者一覧（PDF）</a> / <a href="https://www.city.yachiyo.lg.jp/soshiki/53/">八千代市選挙管理委員会</a></li>
    <li><a href="https://www.city.yachiyo.lg.jp/site/yachiyosigikai/4154.html">八千代市議会だより</a></li>
@@ -242,7 +246,7 @@ const B=[
 [40,"大塚 ゆうすけ",42,"自由民主党","現",4,3186,2,"会社役員","大和田新田"],
 [41,"はぎわら 麻由美",51,"無所属","現",1,2153,6,"会社役員","上高野"]
 ];
-// real=議会での表記 kw=ひとこと s=公報の標語 k=公報の主張 r=実績(本人・政党の申告) c=経歴 kh=会派 g=市議会での質問[[時期,内容]] gn=質問がない理由 w=サイト・SNS[[名称,URL]]
+// real=議会での表記 kw=ひとこと s=公報の標語 k=公報の主張 r=実績(本人・政党の申告) c=経歴 kh=会派 g=市議会での質問[[時期,内容]] gn=質問がない理由 w=サイト・SNS[[名称,URL]] rs=ブログ・note・公式サイトの最近の投稿[[日付,内容,URL]] rn=更新状況の注記
 const X={
 1:{real:"嵐 芳隆",kw:["元議長"],s:"好きです八千代。八千代の未来へ！",
  k:["上高野・村上地域にコミュニティセンターを設置","高齢者が使える乗合交通サービスの導入","安全な通学路の整備と、東葉高速の通学定期の値下げ","勝田台駅北口の渋滞解消","サークル活動・文化イベントへの支援を強化"],
@@ -308,7 +312,8 @@ const X={
  c:["1971年 東京都大田区生まれ、拓殖大学紅陵高校卒","スポーツインストラクター","2006年初当選、市議5期","福祉常任委員会、議会運営委員会"],
  kh:"日本共産党（代表）",
  g:[["2026年9月","中学校給食の無償化を求めた／核兵器禁止条約の締約国会議へのオブザーバー参加を国に求めるよう要望"],["2026年6月","辞典や鍵盤ハーモニカなど、毎年かかる教材費の負担を貸し出しで減らすよう要望"],["2026年3月","物価高対策の5千円給付は不十分とし、税収増を暮らしに還元するよう要望／児童会館の廃止後になくなった、親子で遊べる屋内の場所を要望"]],
- w:[["党の紹介ページ","https://www.jcp-yachiyo.jp/hp_giin/horiguti/"],["X","https://x.com/akiko_horiguti"],["Instagram","https://www.instagram.com/akiko.horiguti/"],["Facebook","https://www.facebook.com/profile.php?id=100007390785178"],["ブログ","https://ameblo.jp/horiguti-3271/"]]},
+ w:[["党の紹介ページ","https://www.jcp-yachiyo.jp/hp_giin/horiguti/"],["X","https://x.com/akiko_horiguti"],["Instagram","https://www.instagram.com/akiko.horiguti/"],["Facebook","https://www.facebook.com/profile.php?id=100007390785178"],["ブログ","https://ameblo.jp/horiguti-3271/"]],
+ rn:"ブログの最終投稿は2020年1月です。"},
 14:{s:"東葉高速鉄道の運賃値下げを",
  k:["東葉高速の運賃値下げ","緊急提案：中学校給食の無償化、水道基本料金の免除の延長","指定ごみ袋の値上げに反対","「戦争国家づくり」に反対し、憲法9条を守る"],
  r:[JCP],
@@ -339,7 +344,8 @@ const X={
  c:["1951年 八千代市神野生まれ、市川高・法政大学卒","中学校教諭を37年、退職後は農業","2014年初当選、市議3期","文教経済常任委員会、広報委員会"],
  kh:"日本共産党",
  g:[["2026年9月","プラスチック類の分別収集の有料化に反対。費用は市民ではなく国に求めるべきと要望"],["2026年6月","プラごみ収集の有料化は問題と指摘。可燃ごみの回収が週2回になる場合の周知を要望"],["2025年12月","物価高で困窮する市民の支援に財政調整基金の活用を／子どもの権利条例の早期制定を／中学生の自衛隊での職場体験をやめるよう求めた"]],
- w:[["党の紹介ページ","https://www.jcp-yachiyo.jp/hp_giin/ihara/"],["X","https://x.com/tyu318"],["ブログ","https://ameblo.jp/tyu-santamaria/"]]},
+ w:[["党の紹介ページ","https://www.jcp-yachiyo.jp/hp_giin/ihara/"],["X","https://x.com/tyu318"],["ブログ","https://ameblo.jp/tyu-santamaria/"]],
+ rn:"ブログの最終投稿は2023年2月です。"},
 19:{real:"立川 清英",kw:["監査委員"],s:"地域の声をカタチに！",
  k:["浸水対策と避難所の環境整備","住宅の耐震化とインフラの老朽化対策、道路のバリアフリー化と防犯カメラの拡充","在宅介護・認知症対策、団地地域の発展","ひとり親・生活困窮者の支援","妊娠・出産・子育ての環境、待機児童と放課後の対策、子育て相談窓口"],
  r:["学校給食センターの開設、医療用ウィッグの助成"],
@@ -406,7 +412,8 @@ const X={
 34:{kw:["社労士・行政書士"],s:"元・甲子園球児・特定社会保険労務士・行政書士",
  k:["労働・年金の無料相談センターを開設（社労士会と連携）","市の委託先で働く人の適正な労働条件","成年後見制度の普及と権利擁護のネットワーク","孤独・孤立への早期対応、遺言・相続の無料相談","社労士会による出前授業、横断歩道を見やすく"],
  c:["高津東に32年在住","滝川高校（甲子園ベスト16）、関西学院大学社会学部卒","三浦法務事務所。社会保険労務士・行政書士・FP2級"],
- w:[["公式サイト","https://miurakiyotobaseball.com"]]},
+ w:[["公式サイト","https://miurakiyotobaseball.com"]],
+ rs:[["2026-12-14","日本行政書士政治連盟千葉会の葛南地区長から推薦状","https://miurakiyotobaseball.com/2026/12/14/%e6%97%a5%e6%9c%ac%e8%a1%8c%e6%94%bf%e6%9b%b8%e5%a3%ab%e6%94%bf%e6%b2%bb%e9%80%a3%e7%9b%9f%e5%8d%83%e8%91%89%e4%bc%9a%e8%91%9b%e5%8d%97%e5%9c%b0%e5%8c%ba%e9%95%b7%e3%81%ae%e6%97%a9%e7%80%ac%e6%a7%98/"],["2026-11-18","新しい活動ツールが完成","https://miurakiyotobaseball.com/2026/11/18/%e3%81%84%e3%82%88%e3%81%84%e3%82%88%e3%80%81%e9%81%b8%e6%8c%99%e3%82%82%e3%81%be%e3%81%98%e3%81%8b%e3%81%ab%e3%81%aa%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f%e3%80%82%e8%83%b8%e3%81%ae%e9%ab%98%e9%b3%b4/"],["2026-10-01","成年後見人としての活動","https://miurakiyotobaseball.com/2026/10/01/%e6%88%90%e5%b9%b4%e5%be%8c%e8%a6%8b%e4%ba%ba%e3%81%a8%e3%81%97%e3%81%a6%e3%81%ae%e6%b4%bb%e5%8b%95/"]]},
 35:{kw:["維新の唯一の候補"],s:"市民の命を守ることが、八千代の未来を守る。",
  k:["特定健診・がん検診・歯科健診の受診率を上げ、予防で医療費の負担を減らす","買い物難民対策：スーパー・コンビニとの連携、ネット注文と宅配の拡充、配達費の助成","ハザードマップの見直し、家庭の備蓄品の購入補助、避難所の運用ルールの明確化","外国人を含む全加入者への国保料の適正な徴収、未納対策"],
  c:["1963年生まれ、高津在住","立命館大学経営学部卒","セブン-イレブン・ジャパン、コーシン乳業に15年"]},
@@ -416,14 +423,16 @@ const X={
  c:["市議1期"],
  kh:"会派に属さない議員",
  g:[["2026年9月","ユネスコスクールの参加校が県内で突出して多い理由／教科書展示会で記述内容への市民意見を聞くべき／陸上自衛隊宿舎跡地の利用方針／空き家と固定資産税の推移／農業従事者を増やす施策"],["2026年6月","校外活動の安全管理／教育のデジタル化の弊害／外国人への出産育児一時金の支給実態／ウォーターPPPのリスク／バラのまちのブランド化"],["2026年3月","公共工事のインフレスライド／政党機関紙の庁舎内での販売・勧誘の調査／帰化者・外国人世帯の生活保護の実態／習志野演習場の航空機騒音への要請の中止を求めた"],["2025年12月","中学校体育館の空調工事の落札価格／コロナワクチン接種後の死亡増の原因調査／公務員の農業従事を提案／外国人の国保料の滞納"]],
- w:[["ブログ","https://ameblo.jp/hosyuevents/"],["X","https://x.com/hosyuevents"],["Instagram","https://www.instagram.com/hiroshi_wakamatsu1959/"],["Facebook","https://www.facebook.com/hiroshi.wakamatsu.549"],["YouTube","https://www.youtube.com/@%E8%8B%A5%E6%9D%BE%E3%81%B2%E3%82%8D%E3%81%97-x8r"],["参政党の紹介ページ","https://sanseito.jp/news/n12356/"]]},
+ w:[["ブログ","https://ameblo.jp/hosyuevents/"],["X","https://x.com/hosyuevents"],["Instagram","https://www.instagram.com/hiroshi_wakamatsu1959/"],["Facebook","https://www.facebook.com/hiroshi.wakamatsu.549"],["YouTube","https://www.youtube.com/@%E8%8B%A5%E6%9D%BE%E3%81%B2%E3%82%8D%E3%81%97-x8r"],["参政党の紹介ページ","https://sanseito.jp/news/n12356/"]],
+ rs:[["2026-12-07","参政党千葉第二支部の総決起大会（12月11日）のお知らせ","https://ameblo.jp/hosyuevents/entry-12986796977.html"],["2026-12-03","11月議会での一般質問の報告（全5回）：小学校のバス事故、千葉豪雨の被害と復興、保品地区の振興、投票率の向上、外国人住民の市税の納付と社会保障給付の実態","https://ameblo.jp/hosyuevents/entry-12986270103.html"]]},
 37:{real:"石山 泰之",kw:["防災士","4人の子の父"],s:"",
  k:["待機児童対策、学校の暑さ対策","道路の冠水対策、住宅の耐震化、避難所の整備","物価高対策、在宅介護・認知症対策","東葉高速鉄道など公共交通の維持、乗り合いタクシーの拡充"],
  r:["会派の実績として：学童保育の朝7時半開所、補聴器購入費の助成、県内初の災害救援自販機（本人サイト）"],
  c:["公明党八千代支部 副支部長、市議1期","防災士"],
  kh:"公明党",
  g:[["2026年3月","新年度の予算編成と物価高対策（全市民への5,000円給付など）／給食費無償化の準備／RSウイルスの母子免疫ワクチンの定期接種／避難所での母子の生活支援／ヒアリングフレイルと補聴器の購入補助"]],
- w:[["公式サイト","https://ishiyamasite.pages.dev/"],["Instagram","https://www.instagram.com/ishiyama_yasuyuki/"],["Threads","https://www.threads.net/@ishiyama_yasuyuki"],["YouTube","https://www.youtube.com/@ishiyama_channel"],["note","https://note.com/ishiyamaya_y/"]]},
+ w:[["公式サイト","https://ishiyamasite.pages.dev/"],["Instagram","https://www.instagram.com/ishiyama_yasuyuki/"],["Threads","https://www.threads.net/@ishiyama_yasuyuki"],["YouTube","https://www.youtube.com/@ishiyama_channel"],["note","https://note.com/ishiyamaya_y/"]],
+ rs:[["2026-12-19","選挙戦最終日の街頭活動の報告","https://note.com/ishiyamaya_y/n/n05ad886751f3"],["2026-12-18","横山県議会議員と街頭活動","https://note.com/ishiyamaya_y/n/n5a38cc72790d"],["2026-12-18","音声配信『小さな声を聴く♪ 音声で届けるイシヤマラボ』","https://note.com/ishiyamaya_y/n/nfa455547a837"]]},
 38:{real:"飯川 英樹",kw:["2026年に会派を離脱"],s:"いいまちつくろう！",
  k:["東葉高速の運賃値下げ","計画道路の早期開通で渋滞解消","豪雨対策と避難所のトイレ","コミュニティバスの運行","待機児童の解消","これからの課題：給食費の完全無償化、無電柱化、高津団地に商業施設、タクシー券を使いやすく"],
  r:["東葉高速の運賃問題を議会で追及（本人申告）","学校空調の遅れを指摘し早期設置へ（同）","緑が丘西の学校設置の足がかり、高津連絡所の設置（同）","高津の交差点に歩行者用ボタンを設置し渋滞を軽減（同）"],
@@ -449,7 +458,7 @@ const X={
  g:[["2026年9月","（決算の審査で）商店街・商業活性化の補助金の継続・拡大／新木戸上高野原線の通学路としての暫定整備（市は冬休み明けの歩行開始を目指すと答弁）"],["2026年3月","子どもの居場所づくり（8月に試行）／ふれあいプラザ改修中の学校プール／中学生のネット安全講座を全校で"],["2025年12月","大和田新田の交通事故後の対応、みどりが丘第二小の通学路／自治会や市民活動を守る「市民活動総合補償制度」の導入を要望"]],
  w:[["公式サイト","https://hagiwaramayumi.com"],["Instagram","https://www.instagram.com/mayumi_hagiwara._/"],["Facebook","https://www.facebook.com/mayumi.hagiwara"],["YouTube","https://www.youtube.com/@hagiwaraChannel"],["会派の紹介ページ","https://yachiyojimin.com/member/hagiwaramayumi/"]]}
 };
-const D=B.map(r=>Object.assign({no:r[0],name:r[1],age:r[2],party:r[3],st:r[4],terms:r[5],votes:r[6],rank:r[7],job:r[8],area:r[9],real:"",kw:[],s:"",k:[],r:[],c:[],kh:"",g:[],gn:"",w:[]},X[r[0]]));
+const D=B.map(r=>Object.assign({no:r[0],name:r[1],age:r[2],party:r[3],st:r[4],terms:r[5],votes:r[6],rank:r[7],job:r[8],area:r[9],real:"",kw:[],s:"",k:[],r:[],c:[],kh:"",g:[],gn:"",w:[],rs:[],rn:""},X[r[0]]));
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -501,8 +510,8 @@ function detail(d){
  const facts=[["党派",d.party],["区分",stLabel(d)],["年齢",d.age+"歳"],["職業",d.job],["住まい",d.area],...(d.votes?[["前回2022年",prevText(d)]]:[]),...(d.kh?[["市議会の会派",d.kh]]:[])];
  let main=sec("選挙公報での主張",`出典：<a href="${KOHO}" target="_blank" rel="noopener">八千代市 選挙公報</a>（要約）`,d.k.length?ul(d.k):`<p class="empty">公報に政策の記載がありません。</p>`);
  if(d.r.length)main+=sec("実績（本人・所属政党の申告）","第三者が確認したものではありません",ul(d.r));
- if(d.st==="現")main+=sec("市議会での主な質問",`出典：<a href="${GIKAI}" target="_blank" rel="noopener">八千代市議会だより</a>（2025年12月〜2026年9月の議会分を要約）`,d.g.length?`<dl class="gk">${d.g.map(([t,x])=>`<dt>${esc(t)}議会</dt><dd>${esc(x)}</dd>`).join("")}</dl>`:`<p class="empty">${esc(d.gn||"この期間の市議会だよりに掲載がありません。")}</p>`);
- const sns=d.w.length?`<ul class="sns">${d.w.map(([l,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} ↗</a></li>`).join("")}</ul><p class="note">投稿の内容はリンク先で確認してください。X・Instagram・Facebookはログインが必要なため、ここでは要約していません。</p>`:`<p class="empty">本人の公式サイト・政党サイト・届出書類で確認できたアカウントはありません。名前で検索するときは同姓同名の別人に注意してください。</p>`;
+ if(d.st==="現")main+=sec("市議会での主な質問",`出典：<a href="${GIKAI}" target="_blank" rel="noopener">八千代市議会だより</a>（2025年12月〜2026年9月の議会分を要約。11月議会の分は未発行）`,d.g.length?`<dl class="gk">${d.g.map(([t,x])=>`<dt>${esc(t)}議会</dt><dd>${esc(x)}</dd>`).join("")}</dl>`:`<p class="empty">${esc(d.gn||"この期間の市議会だよりに掲載がありません。")}</p>`);
+ const sns=d.w.length?`<ul class="sns">${d.w.map(([l,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} ↗</a></li>`).join("")}</ul>${d.rs.length?`<h3 class="rh">最近の投稿</h3><ul class="rs">${d.rs.map(([t,x,u])=>`<li><time datetime="${t}">${+t.slice(5,7)}/${+t.slice(8)}</time><a href="${esc(u)}" target="_blank" rel="noopener">${esc(x)}</a></li>`).join("")}</ul>`:""}${d.rn?`<p class="note">${esc(d.rn)}</p>`:""}<p class="note">ブログ・note・公式サイトの新着は公式RSSから12月19日時点で取得。YouTubeは自動取得が禁止、X・Instagram・Facebookはログインが必要なため、リンクのみ載せています。</p>`:`<p class="empty">本人の公式サイト・政党サイト・届出書類で確認できたアカウントはありません。名前で検索するときは同姓同名の別人に注意してください。</p>`;
  const side=sec("基本情報","",`<dl class="facts">${facts.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join("")}</dl>`)
   +(d.c.length?sec("経歴・人物","出典：選挙公報・本人サイトなど",ul(d.c)):"")
   +sec("公式サイト・SNS","本人の公式サイト・政党サイト・届出書類に載っているもの",sns)
@@ -554,7 +563,7 @@ document.addEventListener("click",e=>{
 $("q").addEventListener("input",e=>{state.q=e.target.value.trim();render()});
 $("sort").addEventListener("change",e=>{state.sort=e.target.value;render()});
 addEventListener("hashchange",route);
-addEventListener("claude:export",e=>e.detail.setRows("#cards",D.map(d=>({"番号":d.no,"氏名":d.name,"議会での表記":d.real,"年齢":d.age,"党派":d.party,"区分":stLabel(d),"職業":d.job,"住まい":d.area,"前回得票":d.votes||"","公報の標語":d.s,"公報の主張":d.k.join("／"),"実績（申告）":d.r.join("／"),"経歴":d.c.join("／"),"市議会での質問":d.g.map(([t,x])=>`${t}：${x}`).join("／"),"サイト・SNS":d.w.map(([l,u])=>`${l} ${u}`).join(" ")}))));
+addEventListener("claude:export",e=>e.detail.setRows("#cards",D.map(d=>({"番号":d.no,"氏名":d.name,"議会での表記":d.real,"年齢":d.age,"党派":d.party,"区分":stLabel(d),"職業":d.job,"住まい":d.area,"前回得票":d.votes||"","公報の標語":d.s,"公報の主張":d.k.join("／"),"実績（申告）":d.r.join("／"),"経歴":d.c.join("／"),"市議会での質問":d.g.map(([t,x])=>`${t}：${x}`).join("／"),"サイト・SNS":d.w.map(([l,u])=>`${l} ${u}`).join(" "),"最近の投稿":d.rs.map(([t,x])=>`${t} ${x}`).join("／")}))));
 render();
 route();
 }
