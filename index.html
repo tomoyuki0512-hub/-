@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>八千代市議選2026 候補者ガイド</title>
+<meta name="claude:search" content="2026年12月20日投開票の千葉県八千代市議会議員選挙の候補者41人を、党派・現職新人・前回得票・政策と実績でまとめた候補者ガイド。選挙ポスター掲示板のような番号付きの盤面から候補者を選び、党派や現元新で絞り込み、名前で検索できる。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#141414,#f2f2f2);--sub:light-dark(#5b5b5b,#a9a9a9);--line:light-dark(#e3e3e3,#2c2c2c);--card:light-dark(#fff,#1a1a1a);--red:#e8380d;--band:light-dark(#f6f3ee,#1a1816)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--red);color:#fff}
+header .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;padding-block:40px 44px;align-items:center}
+.kicker{font-weight:700;font-size:15px;opacity:.9;margin:0 0 8px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:0 0 20px;font-weight:900}
+.date{display:inline-block;background:#fff;color:var(--red);font-weight:900;font-size:20px;padding:6px 14px;border-radius:4px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.stats b{display:block;font-size:clamp(26px,3.4vw,36px);line-height:1.1;font-weight:900}
+.stats span{font-size:13px;opacity:.9}
+.board{background:#fff;color:#141414;border-radius:6px;padding:14px}
+.board p{margin:0 0 10px;font-size:13px;font-weight:700;color:#444;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.grid button{border:0;border-top:6px solid var(--c);background:#f1f1f1;padding:6px 2px 7px;font:inherit;cursor:pointer;text-align:center;line-height:1.2;min-height:52px;border-radius:2px;color:#141414}
+.grid button:hover,.grid button:focus-visible{background:#ffe6dc;outline:2px solid var(--red)}
+.grid i{display:block;font-style:normal;font-size:11px;color:#666}
+.grid strong{font-size:13px}
+.grid button.off{opacity:.18}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px;font-size:12px;color:#333}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;background:var(--c);margin-right:4px;vertical-align:-1px}
+section{padding-block:40px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:0 0 18px;font-weight:900}
+.band{background:var(--band)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.bars div{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2.5em;gap:10px;align-items:center;margin-bottom:8px;font-size:15px}
+.bars s{display:block;height:22px;background:var(--c);text-decoration:none;border-radius:2px}
+.bars em{font-style:normal;font-weight:900;text-align:right}
+.note{color:var(--sub);font-size:14px;margin:12px 0 0}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.tools input,.tools select{font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);min-height:44px}
+.tools input{flex:1 1 220px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chips button{font:inherit;font-size:14px;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips button:focus-visible,.tools :focus-visible{outline:2px solid var(--red);outline-offset:2px}
+#count{font-weight:700;margin:8px 0 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:6px;padding:16px 18px;scroll-margin-top:20px}
+.card:target{outline:3px solid var(--red)}
+.top{display:flex;gap:12px;align-items:baseline}
+.no{font-weight:900;color:var(--sub);font-size:14px;flex:none}
+.card h3{margin:0;font-size:22px;line-height:1.25;font-weight:900}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}
+.tags span{font-size:13px;padding:2px 8px;border-radius:3px;background:var(--band);font-weight:700}
+.tags .p{background:var(--c);color:#fff}
+.tags .st{border:1px solid currentColor;background:none}
+.meta{font-size:14px;color:var(--sub);margin:0 0 10px}
+.prev{font-size:14px;margin:0 0 10px}
+.prev b{font-size:18px}
+.card h4{font-size:13px;margin:10px 0 4px;color:var(--red)}
+.card ul{margin:0;padding-left:1.2em;font-size:15px}
+.none{font-size:14px;color:var(--sub);margin:4px 0 0}
+.link{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;overflow-wrap:anywhere}
+footer{background:#141414;color:#ddd;font-size:14px}
+footer .wrap{padding-block:32px}
+footer a{color:#fff}
+footer ul{padding-left:1.2em}
+@media(max-width:860px){header .wrap,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.grid strong{font-size:11px}.grid{grid-template-columns:repeat(6,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div>
+   <p class="kicker">千葉県八千代市議会議員選挙 2026</p>
+   <h1>41人が28議席を争う、<br>定数超え13人の激戦</h1>
+   <span class="date">12月20日(日) 投開票</span>
+   <div class="stats">
+    <div><b>28</b><span>定数</span></div>
+    <div><b>41</b><span>立候補者</span></div>
+    <div><b>1.46倍</b><span>競争率</span></div>
+    <div><b>23/2/16</b><span>現職/元職/新人</span></div>
+   </div>
+  </div>
+  <div class="board">
+   <p><span>候補者掲示板（届出番号順）</span><span>タップで詳細へ</span></p>
+   <div class="grid" id="grid"></div>
+   <div class="legend" id="legend"></div>
+  </div>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap two">
+  <div>
+   <h2>無所属が過半、公明は5人を擁立</h2>
+   <div class="bars" id="partyBars"></div>
+  </div>
+  <div>
+   <h2>現職23人が全員当選しても、5議席は元職・新人へ</h2>
+   <div class="bars" id="stBars"></div>
+   <p class="note">年齢は最年少25歳〜最年長79歳。告示日 12月13日、期日前投票は12月14日〜19日。投票所と時間は入場券で確認してください。</p>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>候補者一覧</h2>
+  <div class="tools">
+   <input id="q" type="search" placeholder="名前・地区・キーワードで検索" aria-label="検索">
+   <select id="sort" aria-label="並び順">
+    <option value="no">届出番号順</option>
+    <option value="votes">前回得票の多い順</option>
+    <option value="young">年齢の若い順</option>
+    <option value="old">年齢の高い順</option>
+   </select>
+  </div>
+  <div class="chips" id="partyChips"></div>
+  <div class="chips" id="stChips"></div>
+  <p id="count"></p>
+  <div class="cards" id="cards"></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <p><b>このページについて</b>　特定の候補者・政党を支持するものではありません。氏名・年齢・党派・職業・住所は八千代市選挙管理委員会の届出一覧（12月13日時点）、前回得票と期数は選挙情報サイト（議ins・地方選挙News）、政策と実績は候補者本人・政党の公表情報と報道によります。情報が見つからない候補者は空欄です。最終判断は選挙公報と各候補者の発信で確認してください。</p>
+  <ul>
+   <li><a href="https://www.city.yachiyo.lg.jp/uploaded/attachment/51887.pdf">八千代市 立候補者一覧（PDF）</a></li>
+   <li><a href="https://www.city.yachiyo.lg.jp/soshiki/53/">八千代市選挙管理委員会</a></li>
+   <li><a href="https://giins.jp/elections/75508">議ins 八千代市議会議員選挙</a> / <a href="https://senkyo-news.jp/chiba/yachiyo/2026-shigisen/">地方選挙News</a></li>
+   <li><a href="https://www.tokyo-np.co.jp/article/534928">東京新聞「八千代市議選告示 41人が立候補」</a> / <a href="https://www.chibanippo.co.jp/articles/1706335">千葉日報</a></li>
+  </ul>
+ </div>
+</footer>
+
+<script>
+{
+const P={"自由民主党":"#1f7a4d","立憲民主党":"#1d4ed8","公明党":"#db2777","日本共産党":"#b91c1c","日本維新の会":"#65a30d","国民民主党":"#ca8a04","参政党":"#ea580c","無所属":"#6b7280"};
+const S={"現":"現職","元":"元職","新":"新人"};
+// [番号,氏名,年齢,党派,現元新,期数,前回票,前回順位,職業,地区,URL,特徴[],政策・実績[]]
+const D=[
+[1,"嵐 よしたか",61,"無所属","現",5,2073,8,"会社役員","上高野","",["当選5回のベテラン"],[]],
+[2,"高山 としあき",55,"無所属","現",3,3729,1,"八千代市議会議員","緑が丘","",["前回トップ当選","早大理工卒・元NTTデータのSE","「完全無所属・市民派」","2021年市長選に出馬"],[]],
+[3,"さわだ 新一",59,"無所属","現",2,1673,12,"不動産業","大和田新田","https://www.s-sawada.jp/",["市議会副議長"],["市初の「特定空き家」の行政代執行","老朽工場の解体","通学路の安全対策・バリアフリー推進"]],
+[4,"大沢 かずはる",79,"無所属","元",0,1344,23,"会社顧問","勝田台南","",["元八千代市長","最年長","2025年市長選に出馬"],["コミュニティバス「ぐるっと号」再導入（2025年市長選の公約）","子どもの居場所・拠点づくり（同）"]],
+[5,"成田 ただし",77,"自由民主党","現",5,1369,22,"八千代市議会議員","村上","",["当選5回のベテラン"],[]],
+[6,"大竹 ひでき",58,"無所属","現",1,1146,25,"八千代市議会議員","大和田","https://instagram.com/ohtake0815",[],[]],
+[7,"山口 いさむ",59,"立憲民主党","現",0,2931,3,"自営業","八千代台東","https://www.y-isamu.com",["1994年初当選","前回3位"],["「ヒトにやさしい市政」の実現"]],
+[8,"塚原 はるゆき",59,"無所属","新",0,0,0,"自営業","大和田新田","https://x.com/nihoniminstop",[],[]],
+[9,"池上 ゆうこ",51,"無所属","新",0,0,0,"自営業","大和田新田","",[],[]],
+[10,"田中 なつ",32,"参政党","新",0,0,0,"無職","下市場","",["参政党公認"],[]],
+[11,"花島 みき",61,"無所属","元",0,1769,9,"会社員","大和田新田","https://hanashimamiki.info",["元市議","2025年市長選に出馬"],[]],
+[12,"おざわ こうじ",53,"自由民主党","現",3,1653,13,"会社役員","ゆりのき台","",[],[]],
+[13,"堀口 明子",55,"日本共産党","現",5,2133,7,"市議会議員","高津","https://www.jcp-yachiyo.jp/hp_giin/horigti/",["当選5回"],[]],
+[14,"武田 なおひさ",62,"日本共産党","新",0,0,0,"政党職員","勝田台南","",[],[]],
+[15,"たかはし 秀行",50,"公明党","現",1,1617,15,"八千代市議会議員","吉橋","https://www.komei.or.jp/km/yachiyo-takahashi-hideyuki",[],["地域要望に応じた交通安全の注意喚起看板の設置など（本人ブログ）"]],
+[16,"たつみ 百恵",54,"無所属","現",2,1472,18,"八千代市議会議員","大和田新田","https://go2senkyo.com/seijika/182181",[],[]],
+[17,"塚本 みちあき",63,"無所属","現",5,1383,20,"会社役員","ゆりのき台","",["当選5回のベテラン"],[]],
+[18,"いはら 忠",75,"日本共産党","現",3,1452,19,"政党役員","神野","",[],[]],
+[19,"立川 きよひで",58,"公明党","現",3,1613,16,"市議会議員","村上","",[],["学校給食センターの開設","医療用ウィッグの助成"]],
+[20,"石黒 まこと",48,"無所属","新",0,0,0,"会社役員","八千代台北","",["学習塾を経営"],[]],
+[21,"ひちわ 真理子",58,"国民民主党","現",1,2584,5,"八千代市議会議員","萱田","https://hichiwamariko.com/",["玉木代表が応援演説（「手取りを増やす」）"],["医療・福祉の充実","防災対策の強化","教育支援の拡充・環境保全","孤独・孤立対策、公共交通"]],
+[22,"黒川 公人",51,"無所属","新",0,0,0,"自営業","萱田町","",["2022年にも出馬（549票）"],[]],
+[23,"横山 あつし",46,"無所属","新",0,0,0,"弁護士法人職員","八千代台西","",[],[]],
+[24,"岡田 ゆうき",34,"無所属","新",0,0,0,"無職","萱田","",[],[]],
+[25,"谷口 こういち",52,"無所属","新",0,0,0,"会社経営者","ゆりのき台","https://www.taniguchi-koichi.com",[],[]],
+[26,"大田 かいと",25,"無所属","新",0,0,0,"団体役員","八千代台東","",["最年少25歳","元国会議員の公設秘書","一般社団法人の理事"],[]],
+[27,"すえなが たかし",66,"公明党","現",3,1764,10,"市議会議員","大和田","",["防災士・防災介助士"],[]],
+[28,"豊田 まさき",41,"無所属","新",0,0,0,"会社役員","島田台","https://masaki-yachiyo.pages.dev/",[],[]],
+[29,"中川 まさみつ",67,"無所属","新",0,0,0,"会社経営","大和田新田","",[],[]],
+[30,"畠山 しゅんすけ",26,"参政党","新",0,0,0,"自営業","萱田","",["参政党公認","YouTubeで政治ニュースを解説"],["子どもの笑顔があふれ、世代を超えて支え合える八千代市"]],
+[31,"ほりこし 薫",50,"無所属","新",0,0,0,"会社員","大和田新田","",[],[]],
+[32,"三田 のぼる",71,"無所属","現",3,1383,21,"八千代市議","大和田","https://mitanoboru.net",[],[]],
+[33,"森 たえこ",63,"公明党","現",1,1633,14,"市議会議員","大和田新田","",["文教経済常任委員"],[]],
+[34,"三浦 きよと",70,"無所属","新",0,0,0,"社会保険労務士・行政書士","高津東","",[],[]],
+[35,"首藤 たけひと",63,"日本維新の会","新",0,0,0,"パート","高津","",["維新の唯一の候補"],[]],
+[36,"若松 ひろし",67,"参政党","現",1,1133,26,"会社経営","村上","",["参政党で唯一の現職"],[]],
+[37,"石山 やすゆき",51,"公明党","現",1,1521,17,"市議会議員","大和田新田","https://ishiyamasite.pages.dev/",["防災士"],["道路陥没を防ぐ路面下の空洞調査"]],
+[38,"いいかわ ひでき",56,"無所属","現",2,1323,0,"市議会議員","緑が丘","https://iikawa-hideki.net",[],[]],
+[39,"林 たかふみ",53,"自由民主党","現",4,2917,4,"八千代市議会議員","八千代台北","",["議長を2回（第39代・42代）","議会運営委員長"],[]],
+[40,"大塚 ゆうすけ",42,"自由民主党","現",4,3186,2,"会社役員","大和田新田","https://yusuke-otsuka.com",["第41代市議会議長","前回2位"],["「絆げる・守る・進める」","農業・子育て・防災・地域医療","京成線沿線の再生"]],
+[41,"はぎわら 麻由美",51,"無所属","現",1,2153,6,"会社役員","上高野","https://hagiwaramayumi.com",["前回6位で初当選"],[]]
+].map(r=>({no:r[0],name:r[1],age:r[2],party:r[3],st:r[4],terms:r[5],votes:r[6],rank:r[7],job:r[8],area:r[9],url:r[10],traits:r[11],pol:r[12]}));
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const parties=Object.keys(P).filter(p=>D.some(d=>d.party===p)).sort((a,b)=>D.filter(d=>d.party===b).length-D.filter(d=>d.party===a).length);
+const state={party:"",st:"",q:"",sort:"no"};
+
+$("legend").innerHTML=parties.map(p=>`<span style="--c:${P[p]}">${p}</span>`).join("");
+const bar=(label,n,max,c)=>`<div><span>${label}</span><s style="width:${n/max*100}%;--c:${c}"></s><em>${n}</em></div>`;
+const pc=parties.map(p=>[p,D.filter(d=>d.party===p).length]);
+$("partyBars").innerHTML=pc.map(([p,n])=>bar(p,n,pc[0][1],P[p])).join("");
+const sc=["現","元","新"].map(s=>[s,D.filter(d=>d.st===s).length]);
+$("stBars").innerHTML=sc.map(([s,n])=>bar(S[s],n,28,s==="現"?"#141414":s==="元"?"#8a8a8a":"#e8380d")).join("")+bar("定数",28,28,"#e8380d55");
+
+const chip=(key,val,label)=>`<button type="button" data-k="${key}" data-v="${esc(val)}" aria-pressed="${state[key]===val}">${label}</button>`;
+function chips(){
+ $("partyChips").innerHTML=chip("party","","すべての党派")+parties.map(p=>chip("party",p,`${p} ${D.filter(d=>d.party===p).length}`)).join("");
+ $("stChips").innerHTML=chip("st","","現元新すべて")+["現","元","新"].map(s=>chip("st",s,S[s])).join("");
+}
+const match=d=>(!state.party||d.party===state.party)&&(!state.st||d.st===state.st)&&(!state.q||[d.name,d.area,d.job,d.party,...d.traits,...d.pol].join(" ").replace(/\s/g,"").includes(state.q.replace(/\s/g,"")));
+
+function card(d){
+ const st=S[d.st]+(d.terms?` ${d.terms}期`:"");
+ const prev=d.votes?`<p class="prev">前回2022年 <b>${d.votes.toLocaleString()}票</b>${d.rank?`（${d.rank}位）`:""}</p>`:"";
+ const list=(h,a)=>a.length?`<h4>${h}</h4><ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
+ const body=list("特徴",d.traits)+list("政策・実績",d.pol)||`<p class="none">公表された政策情報は未確認。選挙公報をご確認ください。</p>`;
+ const link=d.url?`<a class="link" href="${esc(d.url)}" target="_blank" rel="noopener">公式サイト・SNS ↗</a>`:"";
+ return `<article class="card" id="c${d.no}" style="--c:${P[d.party]}"><div class="top"><span class="no">No.${d.no}</span><h3>${esc(d.name)}</h3></div>
+ <div class="tags"><span class="p">${esc(d.party)}</span><span class="st">${st}</span><span>${d.age}歳</span></div>
+ <p class="meta">${esc(d.job)}・${esc(d.area)}在住</p>${prev}${body}${link}</article>`;
+}
+
+function render(){
+ const list=D.filter(match).sort((a,b)=>state.sort==="votes"?b.votes-a.votes||a.no-b.no:state.sort==="young"?a.age-b.age:state.sort==="old"?b.age-a.age:a.no-b.no);
+ $("cards").innerHTML=list.map(card).join("");
+ $("count").textContent=`${list.length}人を表示中`;
+ const on=new Set(list.map(d=>d.no));
+ $("grid").innerHTML=D.map(d=>`<button type="button" data-no="${d.no}" class="${on.has(d.no)?"":"off"}" style="--c:${P[d.party]}" aria-label="${d.no}番 ${esc(d.name)} ${esc(d.party)}"><i>${d.no}</i><strong>${esc(d.name.split(" ")[0])}</strong></button>`).join("");
+ chips();
+}
+
+document.addEventListener("click",e=>{
+ const c=e.target.closest(".chips button");
+ if(c){state[c.dataset.k]=c.dataset.v;render();return}
+ const g=e.target.closest(".grid button");
+ if(g){
+  if(!$("c"+g.dataset.no)){state.party="";state.st="";state.q="";$("q").value="";render()}
+  location.hash="c"+g.dataset.no;
+  $("c"+g.dataset.no).scrollIntoView({block:"start"});
+ }
+});
+$("q").addEventListener("input",e=>{state.q=e.target.value.trim();render()});
+$("sort").addEventListener("change",e=>{state.sort=e.target.value;render()});
+addEventListener("claude:export",e=>e.detail.setRows("#cards",D.map(d=>({"番号":d.no,"氏名":d.name,"年齢":d.age,"党派":d.party,"区分":S[d.st]+(d.terms?` ${d.terms}期`:""),"職業":d.job,"地区":d.area,"前回得票":d.votes||"","特徴":d.traits.join("／"),"政策・実績":d.pol.join("／"),"URL":d.url}))));
+render();
+}
+</script>
+</body>
+</html>
