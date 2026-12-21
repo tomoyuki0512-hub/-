@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>八千代市議選2026 候補者ガイド</title>
-<meta name="claude:search" content="2026年12月20日投開票の千葉県八千代市議会議員選挙の候補者41人のガイド。選挙公報の主張、実績、市議会での質問、経歴、公式サイトとSNSを候補者ごとの詳細ページにまとめ、党派・現職新人で絞り込み、名前やキーワードで検索できる。争点ごとに公報で触れている候補者を一覧にし、最大3人を選んで主張・実績・議会での質問・SNSを横並びで比較できる。有権者数と、駅ごとの年齢・子育て世帯・1人暮らしの推計は別ページにまとめている。市議会議員の仕事・議会日程・報酬・政務活動費は別ページにまとめている。">
+<meta name="claude:search" content="2026年12月20日投開票の千葉県八千代市議会議員選挙の候補者41人のガイド。選挙公報の主張、実績、市議会での質問、経歴、公式サイトとSNSを候補者ごとの詳細ページにまとめ、党派・現職新人で絞り込み、名前やキーワードで検索できる。争点ごとに公報で触れている候補者を一覧にし、最大3人を選んで主張・実績・議会での質問・SNSを横並びで比較できる。有権者数と、駅ごとの年齢・子育て世帯・1人暮らしの推計は別ページにまとめている。市議会議員の仕事・議会日程・報酬・政務活動費は別ページにまとめている。開票結果（12月20日23時47分確定）：投票率33.03%（前回32.43%）、当日有権者169,161人、投票者55,869人、最下位当選は980票で次点と37票差。トップは参政党新人の畠山しゅんすけ3,880票。当選者は現職20・元職1・新人7、党派別では無所属12・公明5・自民4・参政3・共産1・立憲1・国民1・維新1。全41人の得票と当落を一覧・詳細ページに掲載。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
@@ -35,6 +35,35 @@ h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:0 0 20px;font-weight:9
 .grid i{display:block;font-style:normal;font-size:11px;color:#666}
 .grid strong{font-size:13px}
 .grid a.off{opacity:.18}
+.grid a{position:relative}
+.grid a.lose{background:#e4e4e4;color:#777}
+.grid .wb{position:absolute;top:-6px;right:0;background:var(--red);color:#fff;font-size:10px;font-weight:900;line-height:1;padding:3px 3px 2px;border-radius:0 2px 0 3px}
+.res{margin:0 0 8px;font-size:14px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.res b{font-size:20px;font-variant-numeric:tabular-nums}
+.res .wl{font-size:13px;font-weight:900;padding:2px 8px;border-radius:3px;border:1px solid var(--sub);color:var(--sub)}
+.res .wl.w{background:var(--red);border-color:var(--red);color:#fff}
+.rlist{max-width:980px;--lw:13em}
+.rrow{display:grid;grid-template-columns:2.2em minmax(0,var(--lw)) minmax(0,1fr);gap:10px;align-items:center;padding:2px 4px;text-decoration:none;border-radius:4px}
+.rrow:hover,.rrow:focus-visible{background:light-dark(rgba(232,56,13,.08),rgba(232,56,13,.16))}
+.rrow .rk{font-weight:900;color:var(--sub);text-align:right;font-variant-numeric:tabular-nums;font-size:14px}
+.rrow .nm{font-size:15px;font-weight:700;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rrow .nm small{font-weight:500;color:var(--sub);font-size:12px;margin-left:6px}
+.rrow .tk{display:flex;align-items:center;height:22px}
+.rrow .tk i{display:block;height:16px;background:var(--c);border-radius:0 3px 3px 0;flex:none;width:calc((100% - 6.5em) * var(--p))}
+.rrow.lose .tk i{background:light-dark(#c9c4be,#4d4a47)}
+.rrow.lose .nm{color:var(--sub)}
+.rrow .tk em{font-style:normal;font-weight:900;font-size:14px;margin-left:6px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rline{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13px;font-weight:900;color:var(--redt)}
+.rline::before,.rline::after{content:"";flex:1;border-top:2px dashed var(--red)}
+.rsum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 22px;max-width:980px}
+.rsum div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 14px}
+.rsum b{display:block;font-size:26px;font-weight:900;line-height:1.2;font-variant-numeric:tabular-nums}
+.rsum span{font-size:13px;color:var(--sub)}
+.bars2 div{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.6em;gap:10px;align-items:center;margin-bottom:8px;font-size:15px}
+.bars2 s{display:block;height:22px;text-decoration:none;border-radius:2px;background:linear-gradient(90deg,var(--c) 0 var(--w),transparent var(--w)),repeating-linear-gradient(135deg,color-mix(in srgb,var(--c) 35%,transparent) 0 3px,transparent 3px 6px);width:var(--t)}
+.bars2 em{font-style:normal;font-weight:900;text-align:right;font-size:14px;white-space:nowrap}
+.bars2 em small{font-weight:500;color:var(--sub)}
+@media(max-width:760px){.rlist{--lw:7.4em}.rrow{gap:6px;grid-template-columns:1.6em minmax(0,var(--lw)) minmax(0,1fr)}.rrow .tk i{width:calc((100% - 5em) * var(--p))}.rsum{grid-template-columns:repeat(2,minmax(0,1fr))}.rrow .nm small{display:none}}
 .legend{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px;font-size:12px;color:#333}
 .legend span::before{content:"";display:inline-block;width:10px;height:10px;background:var(--c);margin-right:4px;vertical-align:-1px}
 section{padding-block:40px}
@@ -180,35 +209,48 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
  <div class="wrap">
   <div>
    <p class="kicker">千葉県八千代市議会議員選挙 2026</p>
-   <h1>41人が28議席を争う、<br>定数超え13人の激戦</h1>
-   <span class="date">12月20日(日) 投開票</span>
+   <h1>28人の当選者が<br>決まりました</h1>
+   <span class="date">12月20日(日) 投開票・23時47分確定</span>
    <div class="stats">
-    <div><b>28</b><span>定数</span></div>
-    <div><b>41</b><span>立候補者</span></div>
-    <div><b>1.46倍</b><span>競争率</span></div>
-    <div><b>23/2/16</b><span>現職/元職/新人</span></div>
+    <div><b>33.03%</b><span>投票率（前回32.43%）</span></div>
+    <div><b>980票</b><span>最下位当選（次点と37票差）</span></div>
+    <div><b>20/1/7</b><span>当選者 現職/元職/新人</span></div>
+    <div><b>41→28</b><span>立候補者→当選者</span></div>
    </div>
-   <a class="arealink" href="area.html">有権者は170,890人。駅ごとの年齢・世帯のデータ →</a><br>
+   <a class="arealink" href="#result">開票結果を見る（全41人の得票）→</a><br>
+   <a class="arealink gikailink" href="area.html">有権者は170,890人。駅ごとの年齢・世帯のデータ →</a><br>
    <a class="arealink gikailink" href="gikai.html">議員は年に何日働き、いくらもらう？ 議会の日程と報酬・政務活動費 →</a>
   </div>
   <div class="board">
-   <p><span>候補者掲示板（届出番号順）</span><span>タップで詳細ページへ</span></p>
+   <p><span>候補者掲示板（届出番号順・赤い「当」は当選）</span><span>タップで詳細ページへ</span></p>
    <div class="grid" id="grid"></div>
    <div class="legend" id="legend"></div>
   </div>
  </div>
 </header>
 
-<section class="band">
- <div class="wrap two">
-  <div>
-   <h2>無所属が過半、公明は5人を擁立</h2>
-   <div class="bars" id="partyBars"></div>
+<section class="band" id="result">
+ <div class="wrap">
+  <h2>開票結果：最下位当選と次点の差は37票</h2>
+  <div class="rsum">
+   <div><b>169,161人</b><span>当日の有権者</span></div>
+   <div><b>55,869人</b><span>投票者（33.03%）</span></div>
+   <div><b>55,131票</b><span>有効投票</span></div>
+   <div><b>492票</b><span>法定得票数（当選に必要な最低票）</span></div>
   </div>
-  <div>
-   <h2>現職23人が全員当選しても、5議席は元職・新人へ</h2>
-   <div class="bars" id="stBars"></div>
-   <p class="note">年齢は最年少25歳〜最年長79歳。告示日 12月13日、期日前投票は12月14日〜19日。投票所と時間は入場券で確認してください。</p>
+  <div class="rlist" id="rlist"></div>
+  <p class="note">得票順。棒の色は党派、灰色は落選。同じ姓などの候補者がいる場合の按分票で、小数点以下の票があります。出典：八千代市選挙管理委員会「<a href="https://www.city.yachiyo.lg.jp/soshiki/53/90028.html">令和8年12月20日執行 八千代市議会議員選挙 投・開票結果</a>」（12月20日23時47分確定）</p>
+  <div class="two" style="margin-top:34px">
+   <div>
+    <h2>党派別の当選者</h2>
+    <div class="bars2" id="partyBars"></div>
+    <p class="note">濃い部分が当選者、斜線を含む全体の長さが立候補者の数です。</p>
+   </div>
+   <div>
+    <h2>現職20人・元職1人・新人7人が当選</h2>
+    <div class="bars2" id="stBars"></div>
+    <p class="note">現職は23人中20人、新人は16人中7人が当選しました。</p>
+   </div>
   </div>
  </div>
 </section>
@@ -219,6 +261,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
   <div class="tools">
    <input id="q" type="search" placeholder="名前・地区・政策のキーワードで検索（例：東葉高速、不登校）" aria-label="検索">
    <select id="sort" aria-label="並び順">
+    <option value="res" selected>今回の得票順</option>
     <option value="no">届出番号順</option>
     <option value="votes">前回得票の多い順</option>
     <option value="young">年齢の若い順</option>
@@ -226,6 +269,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
    </select>
   </div>
   <div class="chips" id="partyChips"></div>
+  <div class="chips" id="resChips"></div>
   <div class="chips" id="stChips"></div>
   <p id="count"></p>
   <div class="cards" id="cards"></div>
@@ -260,6 +304,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
  <div class="wrap">
   <p><b>このページについて</b>　特定の候補者・政党を支持するものではありません。全員を同じ項目で並べています。氏名・年齢・党派・職業・住まいは八千代市選挙管理委員会の届出一覧、主張と経歴は選挙公報、前回得票と期数は選挙情報サイト（議ins・地方選挙News）、議会での質問は市議会だより（2026年2月〜11月発行の4号）からの要約です。「実績」は本人・所属政党の申告で、第三者が確認したものではありません。SNSは本人の公式サイト・政党サイト・届出書類に載っているものだけを載せ、ブログ・note・公式サイトの新着は公式RSSから12月19日時点で取得しています。「争点で比べる」は公報の要約文に含まれる言葉で機械的に分けたものです。投票の前に選挙公報の原文もご確認ください。</p>
   <ul>
+   <li><a href="https://www.city.yachiyo.lg.jp/soshiki/53/90028.html">開票結果（八千代市選挙管理委員会）</a> / <a href="https://www.city.yachiyo.lg.jp/uploaded/attachment/52124.pdf">得票順（PDF）</a></li>
    <li><a href="gikai.html">市議会議員の仕事とお金（2026年の議会日程と日数、議員報酬・期末手当、政務活動費と使える経費）</a></li>
    <li><a href="area.html">有権者と地域のデータ（駅ごとの推計有権者数・年齢・子育て世帯・1人暮らし、投票区ごとの有権者数）</a></li>
    <li><a href="https://www.city.yachiyo.lg.jp/uploaded/attachment/51895.pdf">八千代市 選挙公報（PDF）</a> / <a href="https://www.city.yachiyo.lg.jp/uploaded/attachment/51889.pdf">立候補者一覧（PDF）</a> / <a href="https://www.city.yachiyo.lg.jp/soshiki/53/">八千代市選挙管理委員会</a></li>
@@ -534,13 +579,16 @@ const X={
  g:[["2026年9月","（決算の審査で）商店街・商業活性化の補助金の継続・拡大／新木戸上高野原線の通学路としての暫定整備（市は冬休み明けの歩行開始を目指すと答弁）"],["2026年3月","子どもの居場所づくり（8月に試行）／ふれあいプラザ改修中の学校プール／中学生のネット安全講座を全校で"],["2025年12月","大和田新田の交通事故後の対応、みどりが丘第二小の通学路／自治会や市民活動を守る「市民活動総合補償制度」の導入を要望"]],
  w:[["公式サイト","https://hagiwaramayumi.com"],["Instagram","https://www.instagram.com/mayumi_hagiwara._/"],["Facebook","https://www.facebook.com/mayumi.hagiwara"],["YouTube","https://www.youtube.com/@hagiwaraChannel"],["会派の紹介ページ","https://yachiyojimin.com/member/hagiwaramayumi/"]]}
 };
-const D=B.map(r=>Object.assign({no:r[0],name:r[1],age:r[2],party:r[3],st:r[4],terms:r[5],votes:r[6],rank:r[7],job:r[8],area:r[9],real:"",kw:[],s:"",k:[],r:[],c:[],kh:"",g:[],gn:"",w:[],rs:[],rn:""},X[r[0]]));
+const RES={"1":[1568,12,1],"2":[2145,5,1],"3":[1490,15,1],"4":[827,31,0],"5":[1156,23,1],"6":[1064.635,24,1],"7":[2073,7,1],"8":[391,39,0],"9":[1045,26,1],"10":[2647,3,1],"11":[1707,11,1],"12":[1800,10,1],"13":[1847,9,1],"14":[943,29,0],"15":[1505,13,1],"16":[1287,21,1],"17":[980,28,1],"18":[817,32,0],"19":[1301,19,1],"20":[614,36,0],"21":[2131,6,1],"22":[620,35,0],"23":[1050,25,1],"24":[904,30,0],"25":[1188,22,1],"26":[735,34,0],"27":[1369,17,1],"28":[1292,20,1],"29":[221,40,0],"30":[3880,1,1],"31":[456,38,0],"32":[791,33,0],"33":[1491,14,1],"34":[182,41,0],"35":[1355,18,1],"36":[1016,27,1],"37":[1420,16,1],"38":[611.364,37,0],"39":[2260,4,1],"40":[2979,2,1],"41":[1972,8,1]};
+const D=B.map(r=>Object.assign({no:r[0],name:r[1],age:r[2],party:r[3],st:r[4],terms:r[5],votes:r[6],rank:r[7],job:r[8],area:r[9],real:"",kw:[],s:"",k:[],r:[],c:[],kh:"",g:[],gn:"",w:[],rs:[],rn:""},X[r[0]],{v26:RES[r[0]][0],r26:RES[r[0]][1],win:!!RES[r[0]][2]}));
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const parties=Object.keys(P).filter(p=>D.some(d=>d.party===p)).sort((a,b)=>D.filter(d=>d.party===b).length-D.filter(d=>d.party===a).length);
-const state={party:"",st:"",q:"",sort:"no"};
+const state={party:"",st:"",res:"",q:"",sort:"res"};
 const stLabel=d=>S[d.st]+(d.terms?` ${d.terms}期`:"");
+const fv=v=>v.toLocaleString("ja-JP",{maximumFractionDigits:3});
+const resText=d=>`${d.win?"当選":"落選"} ${fv(d.v26)}票（${d.r26}位）`;
 const prevText=d=>d.votes?`${d.votes.toLocaleString()}票${d.rank?`（${d.rank}位で当選）`:d.st==="新"?"（落選）":""}`:"";
 const ul=a=>`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
 const BASE=document.title;
@@ -552,20 +600,23 @@ const byNo=n=>D.find(d=>d.no===n);
 const cmpBtn=no=>`<button type="button" class="cmpbtn" data-cmp="${no}" aria-pressed="${cmp.includes(no)}">${cmp.includes(no)?"✓ 比較中（外す）":"＋ 比較に追加"}</button>`;
 
 $("legend").innerHTML=parties.map(p=>`<span style="--c:${P[p]}">${p}</span>`).join("");
-const bar=(label,n,max,c)=>`<div><span>${label}</span><s style="width:${n/max*100}%;--c:${c}"></s><em>${n}</em></div>`;
-const pc=parties.map(p=>[p,D.filter(d=>d.party===p).length]);
-$("partyBars").innerHTML=pc.map(([p,n])=>bar(p,n,pc[0][1],P[p])).join("");
-const sc=["現","元","新"].map(s=>[s,D.filter(d=>d.st===s).length]);
-$("stBars").innerHTML=sc.map(([s,n])=>bar(S[s],n,28,s==="現"?"#141414":s==="元"?"#8a8a8a":"#e8380d")).join("")+bar("定数",28,28,"#e8380d55");
+const bar2=(label,w,n,max,c)=>`<div><span>${label}</span><s style="--c:${c};--t:${n/max*100}%;--w:${n?w/n*100:0}%"></s><em>${w}<small>/${n}人</small></em></div>`;
+const pc=parties.map(p=>[p,D.filter(d=>d.party===p&&d.win).length,D.filter(d=>d.party===p).length]).sort((a,b)=>b[1]-a[1]||b[2]-a[2]);
+$("partyBars").innerHTML=pc.map(([p,w,n])=>bar2(p,w,n,Math.max(...pc.map(x=>x[2])),P[p])).join("");
+const sc=["現","元","新"].map(s=>[s,D.filter(d=>d.st===s&&d.win).length,D.filter(d=>d.st===s).length]);
+$("stBars").innerHTML=sc.map(([s,w,n])=>bar2(S[s],w,n,23,s==="現"?"var(--ink)":s==="元"?"#8a8a8a":"#e8380d")).join("");
+(function(){const rs=[...D].sort((a,b)=>a.r26-b.r26),mx=rs[0].v26;
+ $("rlist").innerHTML=rs.map(d=>`${d.r26===29?`<div class="rline">当選ライン 980票 ／ 次点との差 37票</div>`:""}<a class="rrow${d.win?"":" lose"}" href="#c${d.no}" style="--c:${P[d.party]};--p:${d.v26/mx}" aria-label="${d.r26}位 ${esc(d.name)} ${esc(d.party)} ${fv(d.v26)}票 ${d.win?"当選":"落選"}"><span class="rk">${d.r26}</span><span class="nm">${esc(d.name)}<small>${esc(d.party)}・${S[d.st]}</small></span><span class="tk"><i></i><em>${fv(d.v26)}</em></span></a>`).join("");})();
 
 const chip=(key,val,label)=>`<button type="button" data-k="${key}" data-v="${esc(val)}" aria-pressed="${state[key]===val}">${label}</button>`;
 function chips(){
  $("partyChips").innerHTML=chip("party","","すべての党派")+parties.map(p=>chip("party",p,`${p} ${D.filter(d=>d.party===p).length}`)).join("");
+ $("resChips").innerHTML=chip("res","","当選・落選すべて")+chip("res","w","当選 28")+chip("res","l","落選 13");
  $("stChips").innerHTML=chip("st","","現元新すべて")+["現","元","新"].map(s=>chip("st",s,S[s])).join("");
 }
 const norm=s=>s.replace(/\s/g,"");
 const hay=d=>norm([d.name,d.real,d.area,d.job,d.party,d.s,...d.kw,...d.k,...d.r,...d.c,d.kh,...d.g.map(x=>x[1])].join(" "));
-const match=d=>(!state.party||d.party===state.party)&&(!state.st||d.st===state.st)&&(!state.q||hay(d).includes(norm(state.q)));
+const match=d=>(!state.party||d.party===state.party)&&(!state.st||d.st===state.st)&&(!state.res||(state.res==="w")===d.win)&&(!state.q||hay(d).includes(norm(state.q)));
 
 const short=l=>l.replace(/^.*紹介ページ$/,m=>m.startsWith("会派")?"会派ページ":"党ページ").replace(/（.*）$/,"");
 function card(d){
@@ -574,24 +625,24 @@ function card(d){
  const kw=d.kw.length?`<div class="tags">${d.kw.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:"";
  return `<article class="card" id="card-${d.no}" style="--c:${P[d.party]}"><div class="top"><span class="no">No.${d.no}</span><h3><a href="#c${d.no}">${esc(d.name)}</a></h3></div>
  <div class="tags"><span class="p">${esc(d.party)}</span><span class="st">${stLabel(d)}</span><span>${d.age}歳</span></div>
- <p class="meta">${esc(d.job)}・${esc(d.area)}在住</p>${prev}${kw}
+ <p class="res"><span class="wl${d.win?" w":""}">${d.win?"当選":"落選"}</span><b>${fv(d.v26)}票</b><span>${d.r26}位</span></p><p class="meta">${esc(d.job)}・${esc(d.area)}在住</p>${prev}${kw}
  ${d.s?`<p class="slogan">「${esc(d.s)}」</p>`:""}${ul(d.k.slice(0,3))}${links}
  <p class="more"><a href="#c${d.no}" aria-label="${esc(d.name)}の詳細を見る">詳しく見る →</a>${cmpBtn(d.no)}</p></article>`;
 }
 
 function render(){
- const list=D.filter(match).sort((a,b)=>state.sort==="votes"?b.votes-a.votes||a.no-b.no:state.sort==="young"?a.age-b.age:state.sort==="old"?b.age-a.age:a.no-b.no);
+ const list=D.filter(match).sort((a,b)=>state.sort==="res"?a.r26-b.r26:state.sort==="votes"?b.votes-a.votes||a.no-b.no:state.sort==="young"?a.age-b.age:state.sort==="old"?b.age-a.age:a.no-b.no);
  $("cards").innerHTML=list.map(card).join("")||`<p class="empty">条件に合う候補者がいません。</p>`;
  $("count").textContent=`${list.length}人を表示中`;
  const on=new Set(list.map(d=>d.no));
- $("grid").innerHTML=D.map(d=>`<a href="#c${d.no}" class="${on.has(d.no)?"":"off"}" style="--c:${P[d.party]}" aria-label="${d.no}番 ${esc(d.name)} ${esc(d.party)}"><i>${d.no}</i><strong>${esc(d.name.split(" ")[0])}</strong></a>`).join("");
+ $("grid").innerHTML=D.map(d=>`<a href="#c${d.no}" class="${on.has(d.no)?"":"off"}${d.win?"":" lose"}" style="--c:${P[d.party]}" aria-label="${d.no}番 ${esc(d.name)} ${esc(d.party)} ${d.win?"当選":"落選"}">${d.win?`<b class="wb">当</b>`:""}<i>${d.no}</i><strong>${esc(d.name.split(" ")[0])}</strong></a>`).join("");
  chips();
 }
 
 function detail(d){
  const i=D.indexOf(d),pv=D[i-1],nx=D[i+1];
  const sec=(h,src,body)=>`<section class="dsec"><h2>${h}</h2>${src?`<p class="src">${src}</p>`:""}${body}</section>`;
- const facts=[["党派",d.party],["区分",stLabel(d)],["年齢",d.age+"歳"],["職業",d.job],["住まい",d.area],...(d.votes?[["前回2022年",prevText(d)]]:[]),...(d.kh?[["市議会の会派",d.kh]]:[])];
+ const facts=[["2026年の結果",resText(d)],["党派",d.party],["区分",stLabel(d)],["年齢",d.age+"歳"],["職業",d.job],["住まい",d.area],...(d.votes?[["前回2022年",prevText(d)]]:[]),...(d.kh?[["市議会の会派",d.kh]]:[])];
  let main=sec("選挙公報での主張",`出典：<a href="${KOHO}" target="_blank" rel="noopener">八千代市 選挙公報</a>（要約）`,d.k.length?ul(d.k):`<p class="empty">公報に政策の記載がありません。</p>`);
  if(d.r.length)main+=sec("実績（本人・所属政党の申告）","第三者が確認したものではありません",ul(d.r));
  if(d.st==="現")main+=sec("市議会での主な質問",`出典：<a href="${GIKAI}" target="_blank" rel="noopener">八千代市議会だより</a>（2025年12月〜2026年9月の議会分を要約。11月議会の分は未発行）`,d.g.length?`<dl class="gk">${d.g.map(([t,x])=>`<dt>${esc(t)}議会</dt><dd>${esc(x)}</dd>`).join("")}</dl>`:`<p class="empty">${esc(d.gn||"この期間の市議会だよりに掲載がありません。")}</p>`);
@@ -607,6 +658,7 @@ function detail(d){
    <p class="dno">No.${d.no} / 41</p>
    <h1 class="dname" tabindex="-1">${esc(d.name)}</h1>
    ${d.real?`<p class="real">議会での表記：${esc(d.real)}</p>`:""}
+   <p class="res" style="margin-top:4px"><span class="wl${d.win?" w":""}">${d.win?"当選":"落選"}</span><b>${fv(d.v26)}票</b><span>41人中${d.r26}位</span></p>
    <div class="tags"><span class="p">${esc(d.party)}</span><span class="st">${stLabel(d)}</span><span>${d.age}歳</span>${d.kw.map(x=>`<span>${esc(x)}</span>`).join("")}</div>
    ${d.s?`<p class="dslogan">「${esc(d.s)}」</p>`:""}
    <p class="more" style="margin-top:16px">${cmpBtn(d.no)}</p>
@@ -629,6 +681,7 @@ function ctable(){
  const ds=cmp.map(byNo);
  const rows=[["党派・区分",d=>`<div class="tags"><span class="p" style="--c:${P[d.party]}">${esc(d.party)}</span><span class="st">${stLabel(d)}</span><span>${d.age}歳</span></div>`],
   ["職業・住まい",d=>`${esc(d.job)}・${esc(d.area)}`],
+  ["2026年の結果",d=>`<b>${esc(resText(d))}</b>`],
   ["前回2022年",d=>d.votes?esc(prevText(d)):"—"],
   ["市議会の会派",d=>d.kh?esc(d.kh):"—"],
   ["公報の標語",d=>d.s?`<b>「${esc(d.s)}」</b>`:"—"],
@@ -702,7 +755,7 @@ document.addEventListener("click",e=>{
 $("q").addEventListener("input",e=>{state.q=e.target.value.trim();render()});
 $("sort").addEventListener("change",e=>{state.sort=e.target.value;render()});
 addEventListener("hashchange",route);
-addEventListener("claude:export",e=>e.detail.setRows("#cards",D.map(d=>({"番号":d.no,"氏名":d.name,"議会での表記":d.real,"年齢":d.age,"党派":d.party,"区分":stLabel(d),"職業":d.job,"住まい":d.area,"前回得票":d.votes||"","公報の標語":d.s,"公報の主張":d.k.join("／"),"実績（申告）":d.r.join("／"),"経歴":d.c.join("／"),"市議会での質問":d.g.map(([t,x])=>`${t}：${x}`).join("／"),"サイト・SNS":d.w.map(([l,u])=>`${l} ${u}`).join(" "),"最近の投稿":d.rs.map(([t,x])=>`${t} ${x}`).join("／")}))));
+addEventListener("claude:export",e=>e.detail.setRows("#cards",D.map(d=>({"番号":d.no,"氏名":d.name,"議会での表記":d.real,"年齢":d.age,"党派":d.party,"区分":stLabel(d),"職業":d.job,"住まい":d.area,"今回の結果":d.win?"当選":"落選","今回得票":d.v26,"今回順位":d.r26,"前回得票":d.votes||"","公報の標語":d.s,"公報の主張":d.k.join("／"),"実績（申告）":d.r.join("／"),"経歴":d.c.join("／"),"市議会での質問":d.g.map(([t,x])=>`${t}：${x}`).join("／"),"サイト・SNS":d.w.map(([l,u])=>`${l} ${u}`).join(" "),"最近の投稿":d.rs.map(([t,x])=>`${t} ${x}`).join("／")}))));
 render();
 themes();
 syncCmp();
