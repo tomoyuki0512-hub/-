@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>証券界の著名人名鑑（日本・世界）</title>
+<meta name="claude:search" content="日本と世界の証券会社・投資銀行の著名人26人（日本8人、世界18人）の名鑑。野村徳七（2代目）（野村證券・野村財閥・創業者）、田淵節也（野村證券・元社長・会長）、奥田健太郎（野村ホールディングス・社長 グループCEO）、荻野明彦（大和証券グループ本社・社長（大和証券社長を兼務））、北尾吉孝（SBIホールディングス・会長兼社長）、松本大（マネックスグループ・会長（代表執行役会長））、キャシー松井（ゴールドマン・サックス証券（元）・元副会長・チーフ日本株ストラテジスト）、ロバート・フェルドマン（モルガン・スタンレーMUFG証券・シニアアドバイザー（元チーフアナリスト））、デビッド・ソロモン（ゴールドマン・サックス・会長兼CEO）、テッド・ピック（モルガン・スタンレー・会長兼CEO）、ジェームズ・ゴーマン（モルガン・スタンレー（名誉会長）・元会長兼CEO／ウォルト・ディズニー会長）、ロイド・ブランクファイン（ゴールドマン・サックス・シニア・チェアマン（元会長兼CEO））、ヘンリー・ポールソン（ゴールドマン・サックス（元）・元会長兼CEO／第74代米財務長官）、ジェイミー・ダイモン（JPモルガン・チェース・会長兼CEO）、セルジオ・エルモッティ（UBS・グループCEO）、サンフォード・ワイル（シティグループ（元）・元会長兼CEO）、チャールズ・シュワブ（チャールズ・シュワブ・創業者・会長）、チャールズ・メリル（メリルリンチ・共同創業者）、トーマス・ピーターフィー（インタラクティブ・ブローカーズ・創業者・会長）、ブラッド・テネフ（ロビンフッド・共同創業者・会長兼CEO）、ケン・グリフィン（シタデル／シタデル・セキュリティーズ・創業者・CEO）、アビー・ジョセフ・コーエン（ゴールドマン・サックス（元）・元チーフ投資ストラテジスト／コロンビア大学教授）、メアリー・ミーカー（モルガン・スタンレー（元）／BOND・元インターネット・アナリスト／BOND創業者）、ジム・オニール（ゴールドマン・サックス（元）・元チーフエコノミスト／英国上院議員）、バイロン・ウィーン（モルガン・スタンレー（元）／ブラックストーン・ストラテジスト）、メレディス・ホイットニー（オッペンハ">
+<meta name="description" content="日本と世界の証券会社・投資銀行の著名な経営者、創業者、アナリストを顔写真付きで一覧にし、クリックで詳しい紹介を表示する名鑑。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#141414,#f2f2f2);--sub:light-dark(#5b5b5b,#a9a9a9);--line:light-dark(#e3e3e3,#2c2c2c);--card:light-dark(#fff,#1a1a1a);--red:#e8380d;--redt:light-dark(#c42f0a,#ff7a52);--band:light-dark(#f6f3ee,#1a1816);--ph:light-dark(#ece8e3,#2a2725)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--red);color:#fff}
+header .wrap{padding-block:30px 36px}
+.kicker{font-weight:700;font-size:15px;opacity:.92;margin:0 0 6px}
+h1{font-size:clamp(28px,4.2vw,44px);line-height:1.2;margin:0;font-weight:900}
+.lead{margin:12px 0 0;font-size:16px;opacity:.96;max-width:760px}
+.stats{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:22px}
+.stats div{border-top:2px solid rgba(255,255,255,.5);padding-top:6px;min-width:7em}
+.stats b{display:block;font-size:30px;line-height:1.1;font-weight:900}
+.stats span{font-size:13px;opacity:.92}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-block:22px 6px}
+.tools input{font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);min-height:44px;flex:1 1 240px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chips button{font:inherit;font-size:14px;min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+#count{font-weight:700;margin:10px 0 14px}
+h2{font-size:clamp(22px,2.8vw,28px);margin:26px 0 12px;font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;padding-bottom:40px}
+.card{all:unset;box-sizing:border-box;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--red);transform:translateY(-2px)}
+.card:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.ph{aspect-ratio:1/1;background:var(--ph);position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.ph .ini{position:absolute;inset:0;display:grid;place-items:center;font-size:56px;font-weight:900;color:var(--sub)}
+.ph .flag{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.66);color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px}
+.ph .nophoto{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-size:12px;color:var(--sub)}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.body h3{margin:0;font-size:19px;line-height:1.3;font-weight:900}
+.body .en{font-size:12px;color:var(--sub);line-height:1.3}
+.body .role{font-size:14px;font-weight:700;line-height:1.4;margin-top:2px}
+.body .feat{font-size:14px;color:var(--sub);line-height:1.55;margin:4px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto;padding-top:8px}
+.tags span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--sub)}
+.tags span.r{border-color:var(--red);color:var(--redt);font-weight:700}
+/* modal */
+dialog{border:0;padding:0;border-radius:10px;width:min(820px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35);overflow:hidden}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.mwrap{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:0;max-height:calc(100dvh - 24px);overflow:auto}
+.mph{background:var(--ph);position:relative}
+.mph img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 22%;display:block}
+.mph .ini{aspect-ratio:1/1;display:grid;place-items:center;font-size:84px;font-weight:900;color:var(--sub)}
+.credit{font-size:11px;color:var(--sub);padding:8px 12px;line-height:1.45;word-break:break-word}
+.mtext{padding:22px 24px 24px}
+.mtext h2{margin:0;font-size:28px;line-height:1.25}
+.mtext .en{color:var(--sub);font-size:14px}
+.mtext .role{font-weight:900;margin:8px 0 0}
+.mtext p.intro{margin:14px 0 0;line-height:1.8}
+.mtext h3{font-size:15px;margin:18px 0 6px;color:var(--redt)}
+.tl{list-style:none;margin:0;padding:0;font-size:14px}
+.tl li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:8px;padding:4px 0;border-bottom:1px dashed var(--line)}
+.tl b{font-variant-numeric:tabular-nums}
+.src{font-size:13px;color:var(--sub);margin-top:16px}
+.x{position:absolute;top:10px;right:10px;z-index:2;font:inherit;font-size:22px;line-height:1;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.mnav{display:flex;justify-content:space-between;gap:8px;margin-top:18px}
+.mnav button{font:inherit;font-size:14px;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);cursor:pointer}
+footer{background:light-dark(#1f1f1f,#0b0b0b);color:#e8e8e8;padding-block:30px 40px;font-size:14px}
+footer a{color:#fff}
+footer h2{color:#fff;font-size:20px;margin-top:0}
+@media(max-width:640px){.mwrap{grid-template-columns:minmax(0,1fr)}.mph img,.mph .ini{aspect-ratio:4/3}.mtext{padding:16px 16px 20px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.body h3{font-size:16px}.body .feat{font-size:13px}.ph .ini{font-size:40px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <p class="kicker">証券・投資銀行の人物名鑑</p>
+  <h1>証券界の著名人（日本・世界）</h1>
+  <p class="lead">証券会社・投資銀行の経営者、創業者、アナリストを集めました。カードを押すと詳しい紹介が開きます。役職は2026年12月時点で確認できたものです。</p>
+  <div class="stats" id="stats"></div>
+ </div>
+</header>
+<main class="wrap">
+ <div class="tools"><input id="q" type="search" placeholder="名前・会社・キーワードで検索（例：野村、ゴールドマン、アナリスト）" aria-label="検索"></div>
+ <div class="chips" id="regionChips" role="group" aria-label="地域"></div>
+ <div class="chips" id="typeChips" role="group" aria-label="分類"></div>
+ <p id="count" aria-live="polite"></p>
+ <div class="grid" id="grid"></div>
+</main>
+<dialog id="modal" aria-labelledby="mName">
+ <button type="button" class="x" id="mClose" aria-label="閉じる">×</button>
+ <div class="mwrap">
+  <div class="mph" id="mPh"></div>
+  <div class="mtext" id="mText"></div>
+ </div>
+</dialog>
+<footer>
+ <div class="wrap">
+  <h2>出典と写真について</h2>
+  <p>人物の経歴は主に Wikipedia（日本語版・英語版）と各社の公表資料によります。写真はウィキメディア・コモンズで自由な利用が認められたもので、各人物の詳細画面に撮影者とライセンスを載せています。自由に使える写真が見つからない人物は、頭文字で表示しています。役職は変わることがあります。</p>
+  <p><a href="index.html">← 八千代市議選2026 候補者ガイドへ</a></p>
+ </div>
+</footer>
+<script>
+const P=[{"id": "nomura", "name": "野村徳七（2代目）", "en": "Tokushichi Nomura II", "region": "日本", "country": "日本", "type": "歴史上の人物", "org": "野村證券・野村財閥", "role": "創業者", "born": "1878〜1945年", "feat": "大阪の両替商から身を起こし、野村證券を創業した「野村財閥」の祖。", "intro": "大阪の両替商「野村商店」に生まれ、家業を継いで2代目徳七を名乗った。情報と調査を重んじる投資で大きな財を築き、1918年に大阪野村銀行（のちの大和銀行）を、1925年に野村證券を設立して野村財閥をつくった。貴族院議員も務めた。いまの野村グループの源流となった人物。", "tl": [["1878", "大阪に生まれる"], ["1918", "大阪野村銀行を設立"], ["1925", "野村證券を設立"], ["1945", "死去"]], "tags": ["野村", "創業"], "pos": "50% 18%", "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Tokushichi_Nomura_II"]], "img": "img/shoken/nomura.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:NOMURA_Tokushichi_II.jpg", "license": "Public domain", "credit": "作者不明"}, {"id": "tabuchi", "name": "田淵節也", "en": "Setsuya Tabuchi", "region": "日本", "country": "日本", "type": "歴史上の人物", "org": "野村證券", "role": "元社長・会長", "born": "1923〜2008年", "feat": "1980年代、野村證券を世界有数の証券会社に押し上げた「大タブチ」。", "intro": "野村證券の社長（1978年〜）、会長（1985年〜）を歴任。バブル期の株式ブームのなかで、野村を世界最大級の利益をあげる証券会社に育てた。のちに社長となった田淵義久氏と区別して「大タブチ」と呼ばれた。1991年、大口顧客への損失補填問題の責任を取って会長を辞任した。", "tl": [["1978", "野村證券社長"], ["1985", "会長"], ["1991", "損失補填問題で会長を辞任"]], "tags": ["野村", "バブル期"], "src": [["Wikipedia（日本語）", "https://ja.wikipedia.org/wiki/田淵節也"]]}, {"id": "okuda", "name": "奥田健太郎", "en": "Kentaro Okuda", "region": "日本", "country": "日本", "type": "経営者", "org": "野村ホールディングス", "role": "社長 グループCEO", "feat": "2020年から日本最大の証券グループ・野村を率いるトップ。経団連の副会長も務める。", "intro": "野村ホールディングスの取締役兼代表執行役社長グループCEOで、野村證券の社長も兼ねる。2020年に社長に就任し、個人向けの資産運用ビジネスやプライベート市場（未上場の資産）への投資拡大を進めている。日本経済団体連合会（経団連）の副会長も務める。", "tl": [["2020", "野村ホールディングス社長 グループCEOに就任"]], "tags": ["野村", "現役トップ"], "src": [["Wikipedia（日本語）", "https://ja.wikipedia.org/wiki/奥田健太郎"]]}, {"id": "ogino", "name": "荻野明彦", "en": "Akihiko Ogino", "region": "日本", "country": "日本", "type": "経営者", "org": "大和証券グループ本社", "role": "社長（大和証券社長を兼務）", "feat": "2024年から大手証券の一角・大和証券グループを率いる。", "intro": "大和証券グループ本社の社長で、傘下の大和証券の社長も兼ねる。2024年4月、中田誠司氏の後を継いで就任した。大和証券は野村證券と並ぶ国内大手の対面証券で、資産管理型の営業への転換を進めている。", "tl": [["2024", "大和証券グループ本社社長に就任"]], "tags": ["大和", "現役トップ"], "src": [["Wikipedia（日本語）", "https://ja.wikipedia.org/wiki/荻野明彦"]]}, {"id": "kitao", "name": "北尾吉孝", "en": "Yoshitaka Kitao", "region": "日本", "country": "日本", "type": "創業者", "org": "SBIホールディングス", "role": "会長兼社長", "born": "1951年生まれ", "feat": "野村證券、ソフトバンクを経てSBIグループを創業。ネット証券最大手を育てた。", "intro": "慶應義塾大学を卒業後、1974年に野村證券に入社し、英国留学や海外勤務を経験した。1995年に孫正義氏に招かれてソフトバンクに移り、1999年にソフトバンク・インベストメント（現・SBIホールディングス）を設立。インターネット証券のSBI証券を国内最大級に育て、2023年には国内株式の売買手数料を無料にした。銀行（SBI新生銀行）や暗号資産にも事業を広げている。中国古典に詳しく、著書が多い。", "tl": [["1974", "野村證券に入社"], ["1995", "ソフトバンクに移る"], ["1999", "ソフトバンク・インベストメント（現SBI）を設立"], ["2023", "SBI証券が国内株の売買手数料を無料に"]], "tags": ["ネット証券", "SBI", "創業"], "src": [["Wikipedia（日本語）", "https://ja.wikipedia.org/wiki/北尾吉孝"]]}, {"id": "matsumoto", "name": "松本大", "en": "Oki Matsumoto", "region": "日本", "country": "日本", "type": "創業者", "org": "マネックスグループ", "role": "会長（代表執行役会長）", "born": "1963年生まれ", "feat": "ゴールドマン・サックスで30歳でパートナーに。1999年にマネックス証券を創業。", "intro": "東京大学法学部を卒業後、ソロモン・ブラザーズを経てゴールドマン・サックスに移り、30歳で同社のゼネラル・パートナーとなった。1999年にソニーと共同でマネックス証券を設立し、ネット証券の草分けとなった。2018年には暗号資産交換業者のコインチェックを買収。東京証券取引所の取締役を務めたほか、米マスターカードの取締役も務める。", "tl": [["1987", "東京大学を卒業し、ソロモン・ブラザーズに入社"], ["1994", "ゴールドマン・サックスのゼネラル・パートナーに"], ["1999", "マネックス証券を設立"], ["2018", "コインチェックを買収"]], "tags": ["ネット証券", "マネックス", "創業"], "pos": "62% 30%", "src": [["Wikipedia（日本語）", "https://ja.wikipedia.org/wiki/松本大_(実業家)"]], "img": "img/shoken/matsumoto.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Oki_Matsumoto_20100124.jpg", "license": "CC BY 2.0", "credit": "Joi Ito"}, {"id": "matsui", "name": "キャシー松井", "en": "Kathy Matsui", "region": "日本", "country": "日本（米国出身）", "type": "アナリスト・エコノミスト", "org": "ゴールドマン・サックス証券（元）", "role": "元副会長・チーフ日本株ストラテジスト", "feat": "1999年に「ウーマノミクス」を提唱した、日本株の名ストラテジスト。", "intro": "ゴールドマン・サックス証券で長く日本株の調査を率い、副会長兼チーフ日本株ストラテジストを務めた。1999年のリポートで、女性の就業拡大が日本経済を押し上げるという「ウーマノミクス」を提唱し、政府の女性活躍政策にも影響を与えた。2020年に同社を退き、ESG（環境・社会・企業統治）を重視するベンチャーキャピタル「MPower Partners」を共同で立ち上げた。", "tl": [["1999", "「ウーマノミクス」を提唱"], ["2020", "ゴールドマン・サックスを退社"], ["2021", "MPower Partnersを共同設立"]], "tags": ["ストラテジスト", "ゴールドマン"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Kathy_Matsui"]], "img": "img/shoken/matsui.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Kathy_Matsui.jpg", "license": "Public domain", "credit": "在日米国大使館（ラーム・エマニュエル駐日米国大使）"}, {"id": "feldman", "name": "ロバート・フェルドマン", "en": "Robert Alan Feldman", "region": "日本", "country": "日本（米国出身）", "type": "アナリスト・エコノミスト", "org": "モルガン・スタンレーMUFG証券", "role": "シニアアドバイザー（元チーフアナリスト）", "born": "1953年生まれ", "feat": "テレビでもおなじみの、日本経済を分析し続ける米国人エコノミスト。", "intro": "経済学博士。モルガン・スタンレーMUFG証券で日本担当のチーフアナリスト、経済調査部長を務め、日本の構造改革や財政、生産性の問題を長年分析してきた。現在は同社のシニアアドバイザーで、東京理科大学の客員教授。経済番組のコメンテーターとしても知られる。", "tl": [], "tags": ["エコノミスト", "モルガン・スタンレー"], "src": [["Wikipedia（日本語）", "https://ja.wikipedia.org/wiki/ロバート・フェルドマン"]]}, {"id": "solomon", "name": "デビッド・ソロモン", "en": "David M. Solomon", "region": "世界", "country": "米国", "type": "経営者", "org": "ゴールドマン・サックス", "role": "会長兼CEO", "born": "1962年生まれ", "feat": "2018年からゴールドマン・サックスを率いる。DJとしての顔も持つ。", "intro": "投資銀行部門の出身で、1999年にゴールドマン・サックスにパートナーとして入社。2018年10月にCEO、2019年1月に会長に就任した。個人向け銀行事業を縮小し、投資銀行・トレーディングと資産運用に集中する方針を進めている。「DJ D-Sol」の名で音楽活動をしていたことでも知られる。", "tl": [["1999", "ゴールドマン・サックスに入社"], ["2018", "CEOに就任"], ["2019", "会長を兼務"]], "tags": ["ゴールドマン", "現役トップ"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/David_M._Solomon"]], "img": "img/shoken/solomon.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:David_Solomon.jpg", "license": "CC BY 2.0", "credit": "U.S. Secretary of Defense"}, {"id": "pick", "name": "テッド・ピック", "en": "Ted Pick", "region": "世界", "country": "米国", "type": "経営者", "org": "モルガン・スタンレー", "role": "会長兼CEO", "born": "1968年生まれ", "feat": "2024年にゴーマン氏の後を継いだモルガン・スタンレーのトップ。", "intro": "1990年にモルガン・スタンレーに入社し、株式部門や機関投資家向け証券部門（投資銀行・株式・債券・調査）の責任者、共同社長を歴任した。2024年1月にCEO、2025年1月に会長に就任。前任のゴーマン氏が築いた資産運用中心の路線を引き継いでいる。", "tl": [["1990", "モルガン・スタンレーに入社"], ["2024", "CEOに就任"], ["2025", "会長を兼務"]], "tags": ["モルガン・スタンレー", "現役トップ"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Ted_Pick"]]}, {"id": "gorman", "name": "ジェームズ・ゴーマン", "en": "James P. Gorman", "region": "世界", "country": "米国（豪州出身）", "type": "経営者", "org": "モルガン・スタンレー（名誉会長）", "role": "元会長兼CEO／ウォルト・ディズニー会長", "born": "1958年生まれ", "feat": "金融危機後のモルガン・スタンレーを、資産運用中心の会社に立て直した。", "intro": "オーストラリア出身。弁護士、マッキンゼー、メリルリンチを経て2006年にモルガン・スタンレーに入社。2010年から2023年までCEOを務め、富裕層向けの資産運用（ウェルス・マネジメント）に軸足を移す改革で収益を安定させた。ネット証券E*TRADEの買収などで個人向け事業を拡大。2025年からウォルト・ディズニーの会長を務める。", "tl": [["2006", "モルガン・スタンレーに入社"], ["2010", "CEOに就任"], ["2024", "執行会長"], ["2025", "名誉会長／ディズニー会長"]], "tags": ["モルガン・スタンレー", "資産運用"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/James_P._Gorman"]], "img": "img/shoken/gorman.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:JamesPGorman2016.jpg", "license": "CC BY 3.0", "credit": "World Economic Forum"}, {"id": "blankfein", "name": "ロイド・ブランクファイン", "en": "Lloyd Blankfein", "region": "世界", "country": "米国", "type": "経営者", "org": "ゴールドマン・サックス", "role": "シニア・チェアマン（元会長兼CEO）", "born": "1954年生まれ", "feat": "2006〜2018年、金融危機の時代にゴールドマン・サックスを率いた。", "intro": "弁護士から転じ、1981年に商品取引会社J.アーロン（ゴールドマン・サックスが買収）に入社。トレーディング部門で頭角を現し、社長兼COOを経て、2006年にポールソン氏の後任としてCEOとなった。2008年の金融危機を乗り切り、2018年まで会長兼CEOを務めた。", "tl": [["1981", "J.アーロンに入社"], ["2006", "会長兼CEOに就任"], ["2018", "退任（2019年からシニア・チェアマン）"]], "tags": ["ゴールドマン", "トレーディング"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Lloyd_Blankfein"]], "img": "img/shoken/blankfein.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Lloyd_C._Blankfein.jpg", "license": "CC BY 2.0", "credit": "Financial Times photos"}, {"id": "paulson", "name": "ヘンリー・ポールソン", "en": "Henry Paulson", "region": "世界", "country": "米国", "type": "経営者", "org": "ゴールドマン・サックス（元）", "role": "元会長兼CEO／第74代米財務長官", "born": "1946年生まれ", "feat": "ゴールドマン・サックスのトップから米財務長官へ。リーマン危機に対応した。", "intro": "1974年にゴールドマン・サックスに入社し、1999年から2006年まで会長兼CEOを務めた。2006年に米国の財務長官に就任し、2008年の金融危機では不良資産救済プログラム（TARP）などで金融機関の救済を主導した。", "tl": [["1974", "ゴールドマン・サックスに入社"], ["1999", "会長兼CEO"], ["2006", "米財務長官（〜2009年）"]], "tags": ["ゴールドマン", "金融危機"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Henry_Paulson"]], "img": "img/shoken/paulson.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Henry_Paulson_official_Treasury_photo,_2006_(cropped).jpg", "license": "Public domain", "credit": "Treasury Department"}, {"id": "dimon", "name": "ジェイミー・ダイモン", "en": "Jamie Dimon", "region": "世界", "country": "米国", "type": "経営者", "org": "JPモルガン・チェース", "role": "会長兼CEO", "born": "1956年生まれ", "feat": "米国最大の銀行を約20年率いる、ウォール街の「顔」。", "intro": "シティグループでサンフォード・ワイル氏の右腕として働いたのち、バンク・ワンのCEOとなり、2004年の合併でJPモルガン・チェースへ。2005年からCEO、2006年から会長。同社は投資銀行・証券業務でも世界最大級で、ダイモン氏の経済や市場への発言は世界中で注目される。", "tl": [["2000", "バンク・ワンCEO"], ["2005", "JPモルガン・チェースCEO"], ["2006", "会長を兼務"]], "tags": ["JPモルガン", "現役トップ"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Jamie_Dimon"]], "img": "img/shoken/dimon.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Chancellor_Rachel_Reeves_meets_Jamie_Dimon_(54838700663)_(cropped)_(cropped).jpg", "license": "OGL 3", "credit": "Lauren Hurley / No 10 Downing Street"}, {"id": "ermotti", "name": "セルジオ・エルモッティ", "en": "Sergio Ermotti", "region": "世界", "country": "スイス", "type": "経営者", "org": "UBS", "role": "グループCEO", "born": "1960年生まれ", "feat": "2023年にUBSへ復帰し、クレディ・スイスとの統合を指揮する。", "intro": "スイス出身。メリルリンチ、イタリアのウニクレディトを経て、2011年から2020年までUBSのCEOを務めた。スイス・リー会長を経て、2023年のクレディ・スイス救済買収を受けてUBSのCEOに復帰し、世界最大級の資産運用銀行としての統合を進めている。", "tl": [["2011", "UBS CEO（〜2020年）"], ["2021", "スイス・リー会長"], ["2023", "UBS CEOに復帰"]], "tags": ["UBS", "欧州"], "pos": "50% 20%", "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Sergio_Ermotti"]], "img": "img/shoken/ermotti.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Sergio_P._Ermotti.jpg", "license": "CC BY 2.0", "credit": "UBS"}, {"id": "weill", "name": "サンフォード・ワイル", "en": "Sanford I. Weill", "region": "世界", "country": "米国", "type": "経営者", "org": "シティグループ（元）", "role": "元会長兼CEO", "born": "1933年生まれ", "feat": "証券会社の買収を重ね、巨大金融グループ・シティグループを築いた。", "intro": "1960年に仲間と小さな証券会社を創業し、買収を重ねて大手証券シアソンに育てた。その後もトラベラーズ、スミス・バーニー、ソロモン・ブラザーズなどを傘下に収め、1998年にシティコープと合併してシティグループを誕生させた。2003年にCEO、2006年に会長を退いた。", "tl": [["1960", "証券会社を共同創業"], ["1998", "シティグループを誕生させる"], ["2003", "CEOを退任"]], "tags": ["シティ", "M&A"], "pos": "50% 15%", "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Sanford_I._Weill"]], "img": "img/shoken/weill.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Sanford_Weill_2_Shankbone_Metropolitan_Opera_2009.jpg", "license": "CC BY 3.0", "credit": "David Shankbone"}, {"id": "schwab", "name": "チャールズ・シュワブ", "en": "Charles R. Schwab", "region": "世界", "country": "米国", "type": "創業者", "org": "チャールズ・シュワブ", "role": "創業者・会長", "born": "1937年生まれ", "feat": "低い手数料で株を売買する「ディスカウント・ブローカー」の先駆け。", "intro": "1975年に米国で株式の売買手数料が自由化されたのを機に、低い手数料で個人の注文を受ける事業を始めた。自社を米国最大級の証券会社に育て、2008年にCEOを退いたあとも会長・筆頭株主を務める。", "tl": [["1975", "ディスカウント証券事業を開始"], ["2008", "CEOを退任（会長は続投）"]], "tags": ["個人投資家", "創業"], "pos": "50% 14%", "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Charles_R._Schwab"]], "img": "img/shoken/schwab.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Charles_Schwab_in_the_Oval_Office_with_President_Trump.jpg", "license": "Public domain", "credit": "The White House"}, {"id": "merrill", "name": "チャールズ・メリル", "en": "Charles E. Merrill", "region": "世界", "country": "米国", "type": "歴史上の人物", "org": "メリルリンチ", "role": "共同創業者", "born": "1885〜1956年", "feat": "「ウォール街をメインストリートへ」。一般の人に株式投資を広めた。", "intro": "1914年に証券会社を設立し、翌年エドマンド・リンチが加わってメリルリンチとなった。1929年の大暴落の前に顧客へ注意を促したことで知られる。戦後は中流層への株式投資の普及に力を入れ、メリルリンチを米国最大の証券会社に育てた。同社は2009年にバンク・オブ・アメリカの傘下に入った。", "tl": [["1914", "証券会社を設立"], ["1915", "エドマンド・リンチが参加しメリルリンチに"], ["1956", "死去"]], "tags": ["メリルリンチ", "創業"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Charles_E._Merrill"]]}, {"id": "peterffy", "name": "トーマス・ピーターフィー", "en": "Thomas Peterffy", "region": "世界", "country": "米国（ハンガリー出身）", "type": "創業者", "org": "インタラクティブ・ブローカーズ", "role": "創業者・会長", "born": "1944年生まれ", "feat": "コンピューターによる自動売買の先駆け。世界有数の富豪。", "intro": "ハンガリー出身で、1960年代に米国へ移住。プログラマーとして働いたのち、取引所の会員権を買い、コンピューターを使った売買をいち早く取り入れた。その事業をネット証券インタラクティブ・ブローカーズに育て、創業者・会長・筆頭株主を務める。2025年11月時点の推定資産は約1,090億ドルで、世界18位とされる。", "tl": [], "tags": ["ネット証券", "自動売買", "創業"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Thomas_Peterffy"]]}, {"id": "tenev", "name": "ブラッド・テネフ", "en": "Vlad Tenev", "region": "世界", "country": "米国（ブルガリア出身）", "type": "創業者", "org": "ロビンフッド", "role": "共同創業者・会長兼CEO", "born": "1987年生まれ", "feat": "手数料ゼロの株取引アプリで、若い投資家を一気に増やした。", "intro": "ブルガリア生まれ。スタンフォード大学で知り合ったバイジュ・バット氏と、2013年にロビンフッドを共同創業した。売買手数料ゼロのスマホアプリが若い世代に広まり、米国の証券業界の手数料無料化を加速させた。2021年のゲームストップ株騒動では、取引制限をめぐって米議会で証言した。", "tl": [["2013", "ロビンフッドを共同創業"], ["2021", "ゲームストップ株騒動で議会証言、同年上場"]], "tags": ["ネット証券", "フィンテック", "創業"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Vlad_Tenev"]], "img": "img/shoken/tenev.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Portrait_of_Vlad_Tenev.jpg", "license": "CC BY-SA 4.0", "credit": "Pierce Larick"}, {"id": "griffin", "name": "ケン・グリフィン", "en": "Ken Griffin", "region": "世界", "country": "米国", "type": "創業者", "org": "シタデル／シタデル・セキュリティーズ", "role": "創業者・CEO", "born": "1968年生まれ", "feat": "ヘッジファンドと、米国最大級のマーケットメーカーを築いた。", "intro": "ハーバード大学在学中、寮の部屋から転換社債の取引を始めた逸話で知られる。1990年にヘッジファンドのシタデルを設立。その後設立したシタデル・セキュリティーズは、米国株の注文を大量に執行する最大級のマーケットメーカー（売買の仲介役）となった。", "tl": [["1990", "シタデルを設立"], ["2002", "シタデル・セキュリティーズを設立"]], "tags": ["マーケットメーカー", "創業"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Ken_Griffin"]], "img": "img/shoken/griffin.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Kenneth_C._Griffin.jpg", "license": "CC BY-SA 4.0", "credit": "Paul Elledge"}, {"id": "cohen", "name": "アビー・ジョセフ・コーエン", "en": "Abby Joseph Cohen", "region": "世界", "country": "米国", "type": "アナリスト・エコノミスト", "org": "ゴールドマン・サックス（元）", "role": "元チーフ投資ストラテジスト／コロンビア大学教授", "born": "1952年生まれ", "feat": "1990年代の米国株の上昇相場を予見した、強気のストラテジスト。", "intro": "1990年にゴールドマン・サックスに入社し、投資ストラテジストとして1990年代の長い上昇相場を早くから予想して名声を得た。1999年にフォーチュン誌の「ビジネス界で最も影響力のある女性」に選ばれ、その後も金融界の有力女性の常連となった。現在はコロンビア・ビジネススクールの教授。", "tl": [["1990", "ゴールドマン・サックスに入社"], ["1999", "フォーチュン誌の有力女性に選出"]], "tags": ["ストラテジスト", "ゴールドマン"], "pos": "37% 18%", "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Abby_Joseph_Cohen"]], "img": "img/shoken/cohen.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Women_in_Finance_Symposium,_03-29-2010_(4484987290).jpg", "license": "Public domain", "credit": "U.S. Department of the Treasury"}, {"id": "meeker", "name": "メアリー・ミーカー", "en": "Mary Meeker", "region": "世界", "country": "米国", "type": "アナリスト・エコノミスト", "org": "モルガン・スタンレー（元）／BOND", "role": "元インターネット・アナリスト／BOND創業者", "born": "1959年生まれ", "feat": "「インターネットの女王」。毎年の「インターネット・トレンド」報告で知られる。", "intro": "モルガン・スタンレーの証券アナリストとして、1995年のネットスケープ上場に関わり、同年の「インターネット・レポート」でネット時代の到来を予見した。毎年発表した「インターネット・トレンド」報告は業界の必読資料となった。2010年にベンチャーキャピタルのクライナー・パーキンスに移り、2019年に自らBONDを設立した。", "tl": [["1995", "「インターネット・レポート」を発表"], ["2010", "クライナー・パーキンスへ"], ["2019", "BONDを設立"]], "tags": ["アナリスト", "IT", "モルガン・スタンレー"], "pos": "55% 16%", "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Mary_Meeker"]], "img": "img/shoken/meeker.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Mary_Meeker,_Web_2.0_Conference.jpg", "license": "CC BY 2.0", "credit": "Flickr投稿者（詳細はリンク先）"}, {"id": "oneill", "name": "ジム・オニール", "en": "Jim O'Neill", "region": "世界", "country": "英国", "type": "アナリスト・エコノミスト", "org": "ゴールドマン・サックス（元）", "role": "元チーフエコノミスト／英国上院議員", "born": "1957年生まれ", "feat": "2001年に「BRICs」という言葉を生んだエコノミスト。", "intro": "ゴールドマン・サックスのチーフエコノミストとして、2001年のリポートでブラジル・ロシア・インド・中国が先進国（G7）に迫ると予測し、「BRIC」という言葉をつくった。ゴールドマン・サックス・アセット・マネジメントの会長を務めたのち、一代貴族として英国上院議員となり、財務省の閣外大臣も務めた。", "tl": [["2001", "「BRIC」を提唱"], ["2015", "英国上院議員・財務省閣外大臣"]], "tags": ["エコノミスト", "新興国"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Jim_O'Neill,_Baron_O'Neill_of_Gatley"]], "img": "img/shoken/oneill.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Lord_O%27Neill_of_Gatley_crop_2.jpg", "license": "CC BY 3.0", "credit": "Roger Harris"}, {"id": "wien", "name": "バイロン・ウィーン", "en": "Byron Wien", "region": "世界", "country": "米国", "type": "アナリスト・エコノミスト", "org": "モルガン・スタンレー（元）／ブラックストーン", "role": "ストラテジスト", "born": "1933〜2023年", "feat": "毎年1月の「びっくり10大予想」で知られた名物ストラテジスト。", "intro": "モルガン・スタンレーで長く米国株のストラテジストを務め、ウォール街で最も著名な市場予想家の一人とされた。1986年から毎年、市場の多くが起こりそうにないと考える出来事を10個予想する「Ten Surprises（びっくり10大予想）」を発表し、恒例となった。のちにブラックストーンの副会長を務めた。", "tl": [["1986", "「Ten Surprises」の発表を始める"], ["2023", "死去"]], "tags": ["ストラテジスト", "予想"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Byron_Wien"]]}, {"id": "whitney", "name": "メレディス・ホイットニー", "en": "Meredith Whitney", "region": "世界", "country": "米国", "type": "アナリスト・エコノミスト", "org": "オッペンハイマー（元）", "role": "銀行アナリスト", "born": "1969年生まれ", "feat": "2007年にシティグループの減配を予想し、金融危機を言い当てた。", "intro": "オッペンハイマー在籍中の2007年10月、シティグループは資本不足で配当を減らす必要があると指摘した。その後の金融危機で予想が当たり、「ウォール街の予言者」と呼ばれた。一方、2010年に米地方債の大量デフォルトを予想したが、これは実現しなかった。", "tl": [["2007", "シティグループの減配を予想"]], "tags": ["アナリスト", "金融危機"], "src": [["Wikipedia（英語）", "https://en.wikipedia.org/wiki/Meredith_Whitney"]], "img": "img/shoken/whitney.jpg", "imgPage": "https://commons.wikimedia.org/wiki/File:Meredith_Whitney_(2852008236).jpg", "license": "CC BY 2.0", "credit": "Energetic Communications"}];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const TYPES=["経営者","創業者","アナリスト・エコノミスト","歴史上の人物"];
+const st={region:"",type:"",q:""};
+const ini=p=>p.region==="日本"&&!/^[ァ-ヶー・]/.test(p.name)?p.name.slice(0,1):p.en.split(/\s+/).filter(w=>/^[A-Z]/.test(w)&&!/^(II|M\.|C\.|E\.|R\.|I\.|P\.)$/.test(w)).map(w=>w[0]).slice(0,2).join("");
+function photo(p,big){
+ if(p.img)return `<img src="${esc(p.img)}" alt="${esc(p.name)}の写真" loading="${big?"eager":"lazy"}" width="400" height="400">`;
+ return `<div class="ini" aria-hidden="true">${esc(ini(p))}</div>`;
+}
+const norm=s=>s.toLowerCase().replace(/\s/g,"");
+const hay=p=>norm([p.name,p.en,p.org,p.role,p.feat,p.intro,...p.tags].join(" "));
+const match=p=>(!st.region||p.region===st.region)&&(!st.type||p.type===st.type)&&(!st.q||hay(p).includes(norm(st.q)));
+function chips(){
+ const c=(k,v,l,n)=>`<button type="button" data-k="${k}" data-v="${esc(v)}" aria-pressed="${st[k]===v}">${l}${n!=null?` <small>${n}</small>`:""}</button>`;
+ $("regionChips").innerHTML=c("region","","すべて",P.length)+c("region","日本","日本",P.filter(p=>p.region==="日本").length)+c("region","世界","世界",P.filter(p=>p.region==="世界").length);
+ $("typeChips").innerHTML=c("type","","全分類")+TYPES.map(t=>c("type",t,t,P.filter(p=>p.type===t).length)).join("");
+}
+function render(){
+ const list=P.filter(match);
+ $("count").textContent=`${list.length}人を表示中`;
+ $("grid").innerHTML=list.map(p=>`<button type="button" class="card" data-id="${p.id}" aria-haspopup="dialog">
+  <div class="ph">${photo(p)}<span class="flag">${esc(p.region==="日本"?"日本":p.country)}</span>${p.img?"":`<span class="nophoto">自由に使える写真なし</span>`}</div>
+  <div class="body"><h3>${esc(p.name)}</h3><span class="en">${esc(p.en)}</span><span class="role">${esc(p.org)}｜${esc(p.role)}</span><p class="feat">${esc(p.feat)}</p>
+  <div class="tags"><span class="r">${esc(p.type)}</span>${p.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></button>`).join("")||`<p>条件に合う人物がいません。</p>`;
+ chips();
+}
+let cur=null,lastFocus=null;
+function open(id,push=true){
+ const p=P.find(x=>x.id===id);if(!p)return;cur=p;
+ $("mPh").innerHTML=photo(p,true)+(p.img?`<p class="credit">写真：${esc(p.credit)}／<a href="${esc(p.imgPage)}" target="_blank" rel="noopener">${esc(p.license)}</a></p>`:`<p class="credit">自由に利用できる写真が見つからなかったため、頭文字で表示しています。</p>`);
+ const list=P.filter(match),i=list.indexOf(p);
+ $("mText").innerHTML=`<h2 id="mName">${esc(p.name)}</h2><div class="en">${esc(p.en)}${p.born?`｜${esc(p.born)}`:""}</div>
+  <p class="role">${esc(p.org)}｜${esc(p.role)}</p>
+  <div class="tags" style="padding-top:8px"><span class="r">${esc(p.type)}</span><span>${esc(p.region==="日本"?"日本":p.country)}</span>${p.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
+  <p class="intro">${esc(p.intro)}</p>
+  ${p.tl&&p.tl.length?`<h3>主な経歴</h3><ul class="tl">${p.tl.map(([y,x])=>`<li><b>${esc(y)}</b><span>${esc(x)}</span></li>`).join("")}</ul>`:""}
+  <p class="src">出典：${p.src.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("、")}</p>
+  <div class="mnav"><button type="button" id="mPrev" ${i<=0?"disabled":""}>← 前の人物</button><button type="button" id="mNext" ${i<0||i>=list.length-1?"disabled":""}>次の人物 →</button></div>`;
+ const d=$("modal");if(!d.open){lastFocus=document.activeElement;d.showModal()}
+ d.querySelector(".mwrap").scrollTop=0;$("mClose").focus();
+ if(push)history.replaceState(null,"","#"+p.id);
+}
+function close(){const d=$("modal");if(d.open)d.close()}
+$("modal").addEventListener("close",()=>{history.replaceState(null,"",location.pathname+location.search);if(lastFocus&&document.contains(lastFocus))lastFocus.focus();else{const c=cur&&document.querySelector(`.card[data-id="${cur.id}"]`);c&&c.focus()}});
+$("modal").addEventListener("click",e=>{if(e.target===e.currentTarget)close();
+ if(e.target.id==="mPrev"||e.target.id==="mNext"){const list=P.filter(match),i=list.indexOf(cur),n=list[i+(e.target.id==="mNext"?1:-1)];if(n){lastFocus=document.querySelector(`.card[data-id="${n.id}"]`);open(n.id)}}});
+$("mClose").addEventListener("click",close);
+document.addEventListener("click",e=>{const c=e.target.closest(".card");if(c){open(c.dataset.id);return}
+ const b=e.target.closest(".chips button");if(b){st[b.dataset.k]=b.dataset.v;render();document.querySelector(`.chips button[data-k="${b.dataset.k}"][data-v="${CSS.escape(b.dataset.v)}"]`)?.focus()}});
+$("q").addEventListener("input",e=>{st.q=e.target.value.trim();render()});
+$("stats").innerHTML=[[P.length,"人を掲載"],[P.filter(p=>p.region==="日本").length,"日本"],[P.filter(p=>p.region==="世界").length,"世界"],[P.filter(p=>p.img).length,"写真あり"]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
+render();
+if(location.hash.length>1)open(decodeURIComponent(location.hash.slice(1)),false);
+</script>
+</body>
+</html>
